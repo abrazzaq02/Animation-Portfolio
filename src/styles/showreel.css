@@ -238,7 +238,7 @@
   font-size: 2.6cqw;
   letter-spacing: 0.12em;
   color: #fff;
-  background: linear-gradient(90deg, #b4e1d4, #6abaa2);
+  background: var(--grad);
   box-shadow: 0 1cqw 2cqw -1cqw rgba(106, 186, 162, 0.7);
 }
 .sr-hello__sub {
@@ -489,7 +489,7 @@
 }
 .sr-proj__btns b {
   color: #fff;
-  background: linear-gradient(90deg, #b4e1d4, #6abaa2);
+  background: var(--grad);
 }
 .sr-proj__btns i {
   color: var(--berry);
@@ -615,15 +615,15 @@
   margin-bottom: 0.3cqw;
 }
 .sr-cre__code .t {
-  color: #529d86;
+  color: #2f7562;
   font-style: normal;
 }
 .sr-cre__code .a {
-  color: #7a5c9e;
+  color: #2a6b84;
   font-style: normal;
 }
 .sr-cre__code .s {
-  color: #6cb39d;
+  color: #8a5a2b;
   font-style: normal;
 }
 .sr-cre__code--html {

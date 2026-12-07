@@ -69,16 +69,16 @@ export const about = {
 }
 
 export const skills = [
-  { name: 'HTML', level: 95, icon: 'html', color: '#9ADDC9' },
-  { name: 'CSS', level: 90, icon: 'css', color: '#B4E1D4' },
-  { name: 'JavaScript', level: 85, icon: 'js', color: '#93D0BE' },
-  { name: 'Python', level: 85, icon: 'python', color: '#B2E5D6' },
-  { name: 'C++', level: 75, icon: 'cpp', color: '#A7D9CA' },
-  { name: 'Java', level: 75, icon: 'java', color: '#BDE5D9' },
-  { name: 'React', level: 80, icon: 'react', color: '#AADCCD' },
-  { name: 'UI/UX Design', level: 85, icon: 'figma', color: '#C1E9DD' },
-  { name: 'Database Management', level: 70, icon: 'db', color: '#ACDACC' },
-  { name: 'Problem Solving', level: 90, icon: 'brain', color: '#B4E1D4' },
+  { name: 'HTML', level: 95, icon: 'html', color: '#2F7562' },
+  { name: 'CSS', level: 90, icon: 'css', color: '#2A6B84' },
+  { name: 'JavaScript', level: 85, icon: 'js', color: '#3B7F4E' },
+  { name: 'Python', level: 85, icon: 'python', color: '#1F6F5C' },
+  { name: 'C++', level: 75, icon: 'cpp', color: '#4F6F2F' },
+  { name: 'Java', level: 75, icon: 'java', color: '#2C5F7A' },
+  { name: 'React', level: 80, icon: 'react', color: '#2E7D6B' },
+  { name: 'UI/UX Design', level: 85, icon: 'figma', color: '#5A6E2E' },
+  { name: 'Database Management', level: 70, icon: 'db', color: '#2A5E50' },
+  { name: 'Problem Solving', level: 90, icon: 'brain', color: '#3A7363' },
 ]
 
 // category: 'ai' | 'web' | 'app'  ·  cover: which illustrated cover to draw (see components/Covers.jsx)
