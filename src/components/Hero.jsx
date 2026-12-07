@@ -207,7 +207,7 @@ export default function Hero() {
         <h1 className="hero__title">
           <AnimatedText text="HELLO, I'M" className="hero__title-1" delay={0.2} stagger={0.04} />
           <AnimatedText text={profile.name} className="hero__title-2 gradient-text" delay={0.55} stagger={0.05} />
-          <AnimatedText text="COMPUTER SCIENCE STUDENT" className="hero__title-3" delay={1.05} stagger={0.025} />
+          <AnimatedText text={profile.role.toUpperCase()} className="hero__title-3" delay={1.05} stagger={0.025} />
         </h1>
 
         <motion.p
@@ -261,6 +261,20 @@ export default function Hero() {
           <Button href="#contact" variant="ghost" onClick={scrollTo('contact')} mood="wave">
             Contact Me <span aria-hidden>💌</span>
           </Button>
+        </motion.div>
+
+        <motion.div
+          className="hero__links"
+          initial={{ opacity: 0, y: 20 }}
+          viewport={{ once: true, amount: 0.3 }} whileInView={{ opacity: 1, y: 0 }}
+          transition={{ delay: 2.1 }}
+        >
+          <a className="hero__link glass" href={`mailto:${profile.email}`}>
+            <Icon name="mail" /> {profile.email}
+          </a>
+          <a className="hero__link glass" href={profile.socials.linkedin} target="_blank" rel="noreferrer">
+            <Icon name="linkedin" /> linkedin.com/in/aaishakalwar
+          </a>
         </motion.div>
 
         <motion.div

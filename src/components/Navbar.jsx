@@ -11,6 +11,7 @@ const sectionMessages = {
   projects: 'Ooh, my favourite part — try the live demos! 🚀',
   education: 'My academic journey so far 🎓',
   achievements: 'A few things I\'m really proud of 🏆',
+  certificates: 'Every certificate, tap one to see the original 📜',
   contact: "Let's connect! I'd love to hear from you 💌",
 }
 
@@ -74,10 +75,7 @@ export default function Navbar() {
     >
       <a href="#showreel" className="nav__logo" onClick={(e) => go(e, 'showreel')}>
         <span className="nav__logo-badge">{initials}</span>
-        <span className="nav__logo-text">
-          {profile.name.split(' ')[0]}
-          <b>.dev</b>
-        </span>
+        <span className="nav__logo-text nav__logo-text--full">{profile.name}</span>
       </a>
 
       <nav className="nav__links" aria-label="Main">
