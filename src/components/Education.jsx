@@ -55,7 +55,7 @@ export default function Education() {
       <div className="edu-lists">
         <Reveal className="edu-list glass">
           <h3>
-            <Icon name="book" /> Key Courses
+            <Icon name="book" /> Training &amp; Courses
           </h3>
           <ul>
             {courses.map((c, i) => (

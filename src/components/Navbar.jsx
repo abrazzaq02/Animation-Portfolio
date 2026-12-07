@@ -4,7 +4,6 @@ import { navLinks, profile } from '../data/portfolio.js'
 import { useMood } from '../context/MoodContext.jsx'
 
 const sectionMessages = {
-  showreel: 'Grab a snack — this is my 40-second showreel 🎬',
   creative: 'Dream big, build bigger! 🦋',
   home: 'Hi! Welcome to my little corner of the internet ✨',
   about: "Here's a bit about me — nice to meet you! 💕",

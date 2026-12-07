@@ -112,7 +112,7 @@ export default function Footer() {
           ))}
         </nav>
         <div className="footer__socials">
-          {['github', 'linkedin', 'instagram'].map((k) => (
+          {['github', 'linkedin', 'instagram'].filter((k) => profile.socials[k]).map((k) => (
             <a key={k} href={profile.socials[k]} target="_blank" rel="noreferrer" aria-label={k}>
               <Icon name={k} />
             </a>
