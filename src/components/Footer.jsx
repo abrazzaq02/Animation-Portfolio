@@ -103,6 +103,9 @@ export default function Footer() {
           <span className="footer__heart">💗</span>
           <h3>{profile.name}</h3>
           <p>{profile.subtitle}</p>
+          <a className="footer__email" href={`mailto:${profile.email}`}>
+            <Icon name="mail" /> {profile.email}
+          </a>
         </div>
         <nav className="footer__nav" aria-label="Footer">
           {navLinks.map((l) => (

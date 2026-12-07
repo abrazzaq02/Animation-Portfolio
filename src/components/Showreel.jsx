@@ -101,14 +101,14 @@ export const Butterfly = ({ className = '', style }) => (
   <span className={`fly ${className}`} style={style} aria-hidden="true">
     <svg viewBox="0 0 40 32">
       <g className="fly__wl">
-        <path d="M20 16 C10 -2 -4 4 4 14 C-2 22 8 30 20 18Z" fill="#F4A9C9" />
+        <path d="M20 16 C10 -2 -4 4 4 14 C-2 22 8 30 20 18Z" fill="#B7E6D8" />
         <circle cx="9" cy="10" r="2.4" fill="#fff" opacity=".7" />
       </g>
       <g className="fly__wr">
-        <path d="M20 16 C30 -2 44 4 36 14 C42 22 32 30 20 18Z" fill="#EFA6C8" />
+        <path d="M20 16 C30 -2 44 4 36 14 C42 22 32 30 20 18Z" fill="#B4E1D4" />
         <circle cx="31" cy="10" r="2.4" fill="#fff" opacity=".7" />
       </g>
-      <rect x="19" y="8" width="2.4" height="16" rx="1.2" fill="#6B3F55" />
+      <rect x="19" y="8" width="2.4" height="16" rx="1.2" fill="#1C2724" />
     </svg>
   </span>
 )
@@ -308,7 +308,7 @@ const Scenes = memo(function Scenes() {
             <i className="a">.cute</i> {'{'}
           </span>
           <span className="ln">
-            {'  '}color: <i className="s">#F8C8DC</i>;
+            {'  '}color: <i className="s">#D1EFE6</i>;
           </span>
           <span className="ln">
             {'  '}border-radius: <i className="s">99px</i>;
@@ -330,13 +330,13 @@ const Scenes = memo(function Scenes() {
         ))}
         <div className="sr-desk" aria-hidden="true">
           <svg className="sr-desk__laptop" viewBox="0 0 220 150">
-            <rect x="22" y="6" width="176" height="118" rx="12" fill="#fff" stroke="#EFA6C8" strokeWidth="3" />
-            <path className="sr-desk__heart" d="M110 82 C96 72 88 64 88 55 a10 10 0 0 1 22 -3 a10 10 0 0 1 22 3 c0 9 -8 17 -22 27z" fill="#F28CB1" />
-            <path d="M4 128 h212 l-10 14 h-192 z" fill="#F7C6DA" stroke="#EFA6C8" strokeWidth="2" />
+            <rect x="22" y="6" width="176" height="118" rx="12" fill="#fff" stroke="#B4E1D4" strokeWidth="3" />
+            <path className="sr-desk__heart" d="M110 82 C96 72 88 64 88 55 a10 10 0 0 1 22 -3 a10 10 0 0 1 22 3 c0 9 -8 17 -22 27z" fill="#9ADDC9" />
+            <path d="M4 128 h212 l-10 14 h-192 z" fill="#CFEEE5" stroke="#B4E1D4" strokeWidth="2" />
           </svg>
           <span className="sr-desk__table" />
           <span className="sr-desk__mug">☕</span>
-          <span className="sr-desk__plant">🌷</span>
+          <span className="sr-desk__plant">🪴</span>
         </div>
         <p className="sr-cre__tag">
           <Split text="Turning Ideas Into Reality." />
@@ -351,18 +351,18 @@ const Scenes = memo(function Scenes() {
         <div className="sr-env" aria-hidden="true">
           <svg viewBox="0 0 200 160">
             <g className="sr-env__letter">
-              <rect x="40" y="30" width="120" height="90" rx="8" fill="#fff" stroke="#F2B6CF" strokeWidth="2" />
-              <line x1="56" y1="50" x2="140" y2="50" stroke="#F8C8DC" strokeWidth="4" strokeLinecap="round" />
-              <line x1="56" y1="64" x2="120" y2="64" stroke="#F8C8DC" strokeWidth="4" strokeLinecap="round" />
+              <rect x="40" y="30" width="120" height="90" rx="8" fill="#fff" stroke="#C1E7DB" strokeWidth="2" />
+              <line x1="56" y1="50" x2="140" y2="50" stroke="#D1EFE6" strokeWidth="4" strokeLinecap="round" />
+              <line x1="56" y1="64" x2="120" y2="64" stroke="#D1EFE6" strokeWidth="4" strokeLinecap="round" />
             </g>
-            <rect x="20" y="50" width="160" height="100" rx="14" fill="#FBD3E4" stroke="#EFA6C8" strokeWidth="3" />
-            <path d="M22 140 L100 96 L178 140" fill="none" stroke="#EFA6C8" strokeWidth="3" strokeLinejoin="round" />
-            <path className="sr-env__flap" d="M22 58 L100 112 L178 58 Q178 50 170 50 H30 Q22 50 22 58Z" fill="#F9CFE1" stroke="#EFA6C8" strokeWidth="3" strokeLinejoin="round" />
-            <ellipse className="sr-env__eye" cx="78" cy="122" rx="5" ry="6.5" fill="#3E2433" />
-            <ellipse className="sr-env__eye" cx="122" cy="122" rx="5" ry="6.5" fill="#3E2433" />
-            <ellipse cx="66" cy="134" rx="7" ry="3.5" fill="#F28CB1" opacity=".6" />
-            <ellipse cx="134" cy="134" rx="7" ry="3.5" fill="#F28CB1" opacity=".6" />
-            <path d="M92 132 Q100 140 108 132" fill="none" stroke="#B9466D" strokeWidth="2.6" strokeLinecap="round" />
+            <rect x="20" y="50" width="160" height="100" rx="14" fill="#DBF3EC" stroke="#B4E1D4" strokeWidth="3" />
+            <path d="M22 140 L100 96 L178 140" fill="none" stroke="#B4E1D4" strokeWidth="3" strokeLinejoin="round" />
+            <path className="sr-env__flap" d="M22 58 L100 112 L178 58 Q178 50 170 50 H30 Q22 50 22 58Z" fill="#D7F1E9" stroke="#B4E1D4" strokeWidth="3" strokeLinejoin="round" />
+            <ellipse className="sr-env__eye" cx="78" cy="122" rx="5" ry="6.5" fill="#273B36" />
+            <ellipse className="sr-env__eye" cx="122" cy="122" rx="5" ry="6.5" fill="#273B36" />
+            <ellipse cx="66" cy="134" rx="7" ry="3.5" fill="#9ADDC9" opacity=".6" />
+            <ellipse cx="134" cy="134" rx="7" ry="3.5" fill="#9ADDC9" opacity=".6" />
+            <path d="M92 132 Q100 140 108 132" fill="none" stroke="#457A6A" strokeWidth="2.6" strokeLinecap="round" />
           </svg>
           {Array.from({ length: 9 }).map((_, i) => (
             <span key={i} className="sr-env__heart" style={{ '--i': i }}>
@@ -494,8 +494,8 @@ function buildTimeline(root, girl, portrait) {
   tl.fromTo(q('.sr-proj'), { autoAlpha: 0, y: 70, rotateY: -28 }, { autoAlpha: 1, y: 0, rotateY: 0, stagger: 0.18, duration: 0.9 }, 17.45)
   q('.sr-proj').forEach((card, i) => {
     const at = 19.4 + i * 0.75
-    tl.to(card, { scale: 1.06, rotateY: 8, rotateX: -4, y: -8, boxShadow: '0 30px 50px -18px rgba(217,108,157,.55)', duration: 0.35, ease: 'power2.out' }, at)
-    tl.to(card, { scale: 1, rotateY: 0, rotateX: 0, y: 0, boxShadow: '0 14px 30px -14px rgba(217,108,157,.35)', duration: 0.4, ease: 'power2.inOut' }, at + 0.45)
+    tl.to(card, { scale: 1.06, rotateY: 8, rotateX: -4, y: -8, boxShadow: '0 30px 50px -18px rgba(106, 186, 162,.55)', duration: 0.35, ease: 'power2.out' }, at)
+    tl.to(card, { scale: 1, rotateY: 0, rotateX: 0, y: 0, boxShadow: '0 14px 30px -14px rgba(106, 186, 162,.35)', duration: 0.4, ease: 'power2.inOut' }, at + 0.45)
   })
   out([q('.sr-projects__h'), q('.sr-proj')], 22.5)
 

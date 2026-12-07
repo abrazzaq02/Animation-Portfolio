@@ -71,9 +71,9 @@ export function SectionTitle({ eyebrow, title, subtitle }) {
         />
         <defs>
           <linearGradient id="squiggle-grad" x1="0" x2="1">
-            <stop offset="0%" stopColor="#F8C8DC" />
-            <stop offset="50%" stopColor="#E07AA8" />
-            <stop offset="100%" stopColor="#D96C9D" />
+            <stop offset="0%" stopColor="#D1EFE6" />
+            <stop offset="50%" stopColor="#7DC5B0" />
+            <stop offset="100%" stopColor="#6ABAA2" />
           </linearGradient>
         </defs>
       </svg>

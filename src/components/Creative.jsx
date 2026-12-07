@@ -89,7 +89,7 @@ export default function Creative() {
           <b>style.css</b>
           <code>
             <i className="a">.dream</i> {'{'}
-            {'\n  '}background: <i className="s">#F8C8DC</i>;{'\n  '}border-radius: <i className="s">24px</i>;{'\n  '}animation: <i className="s">float 3s</i>;{'\n'}
+            {'\n  '}background: <i className="s">#D1EFE6</i>;{'\n  '}border-radius: <i className="s">24px</i>;{'\n  '}animation: <i className="s">float 3s</i>;{'\n'}
             {'}'}
           </code>
         </div>
@@ -108,19 +108,19 @@ export default function Creative() {
             <Girl pose="sit" mood={mood === 'idle' ? 'happy' : mood} />
           </div>
           <svg className="cre__laptop" viewBox="0 0 220 150" aria-hidden="true">
-            <rect x="22" y="6" width="176" height="118" rx="12" fill="#fff" stroke="#EFA6C8" strokeWidth="3" />
-            <path className="laptop__logo" d="M110 82 C96 72 88 64 88 55 a10 10 0 0 1 22 -3 a10 10 0 0 1 22 3 c0 9 -8 17 -22 27z" fill="#F28CB1" />
-            <text x="110" y="108" textAnchor="middle" fontFamily="JetBrains Mono" fontSize="9" fill="#D96C9D">
+            <rect x="22" y="6" width="176" height="118" rx="12" fill="#fff" stroke="#B4E1D4" strokeWidth="3" />
+            <path className="laptop__logo" d="M110 82 C96 72 88 64 88 55 a10 10 0 0 1 22 -3 a10 10 0 0 1 22 3 c0 9 -8 17 -22 27z" fill="#9ADDC9" />
+            <text x="110" y="108" textAnchor="middle" fontFamily="JetBrains Mono" fontSize="9" fill="#6ABAA2">
               {'<dream big/>'}
             </text>
-            <path d="M4 128 h212 l-10 14 h-192 z" fill="#F7C6DA" stroke="#EFA6C8" strokeWidth="2" />
+            <path d="M4 128 h212 l-10 14 h-192 z" fill="#CFEEE5" stroke="#B4E1D4" strokeWidth="2" />
           </svg>
           <span className="cre__table" />
           <span className="cre__mug" aria-hidden="true">
             ☕
           </span>
           <span className="cre__plant" aria-hidden="true">
-            🌷
+            🪴
           </span>
         </div>
 
