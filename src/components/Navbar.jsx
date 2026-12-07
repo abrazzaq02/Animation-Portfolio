@@ -4,14 +4,15 @@ import { navLinks, profile } from '../data/portfolio.js'
 import { useMood } from '../context/MoodContext.jsx'
 
 const sectionMessages = {
-  creative: 'Dream big, build bigger! 🦋',
-  home: 'Hi! Welcome to my little corner of the internet ✨',
-  about: "Here's a bit about me — nice to meet you! 💕",
-  skills: 'These are the tools I love to code with 💻',
-  projects: 'Ooh, my favourite part — try the live demos! 🚀',
-  education: 'My academic journey so far 🎓',
-  achievements: 'A few things I\'m really proud of 🏆',
-  contact: "Let's connect! I'd love to hear from you 💌",
+  home: "Hi, I'm Aaisha! So glad you stopped by 🌿",
+  about: "Here's a bit about me 💚",
+  skills: 'The tools I use every day 💻',
+  projects: 'Try the live demos, they actually work! 🚀',
+  education: 'How I got here, step by step 🎓',
+  achievements: 'These ones made me really proud 🏆',
+  certificates: 'Tap a certificate to see the real thing 📜',
+  creative: 'This is my happy place 🦋',
+  contact: "I'd love to hear from you 💌",
 }
 
 export default function Navbar() {
@@ -73,11 +74,12 @@ export default function Navbar() {
       transition={{ delay: 1.6, type: 'spring', stiffness: 120, damping: 16 }}
     >
       <a href="#showreel" className="nav__logo" onClick={(e) => go(e, 'showreel')}>
-        <span className="nav__logo-badge">{initials}</span>
-        <span className="nav__logo-text">
-          {profile.name.split(' ')[0]}
-          <b>.dev</b>
-        </span>
+        {profile.photo ? (
+          <img className="nav__logo-badge nav__logo-photo" src={profile.photo} alt="" />
+        ) : (
+          <span className="nav__logo-badge">{initials}</span>
+        )}
+        <span className="nav__logo-text nav__logo-text--full">{profile.name}</span>
       </a>
 
       <nav className="nav__links" aria-label="Main">

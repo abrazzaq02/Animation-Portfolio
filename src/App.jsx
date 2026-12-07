@@ -12,6 +12,7 @@ import Skills from './components/Skills.jsx'
 import Projects from './components/Projects.jsx'
 import Education from './components/Education.jsx'
 import Achievements from './components/Achievements.jsx'
+import Certificates from './components/Certificates.jsx'
 import Contact from './components/Contact.jsx'
 import Footer, { BackToTop, Companion } from './components/Footer.jsx'
 
@@ -33,6 +34,7 @@ export default function App() {
           <Projects />
           <Education />
           <Achievements />
+          <Certificates />
           <Creative />
           <Contact />
           <Outro />

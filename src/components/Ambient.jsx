@@ -3,7 +3,7 @@ import { memo, useEffect, useRef, useState } from 'react'
 
 /* ───────────── floating letters, numbers, code symbols, hearts & stars ───────────── */
 
-const GLYPHS = ['</>', '{ }', '01', 'A', 'B', 'C', '#', ';', '=>', '()', '[ ]', '&&', 'π', '∑', '7', '3', 'λ', 'Ω', '++', '♥', '✦', '★', '✿', '♡', 'x²', '!=', 'if', 'js', '💻', '⌨️', '🖱️', '🌸']
+const GLYPHS = ['</>', '{ }', '01', 'A', 'B', 'C', '#', ';', '=>', '()', '[ ]', '&&', 'π', '∑', '7', '3', 'λ', 'Ω', '++', '♥', '✦', '★', '✿', '♡', 'x²', '!=', 'if', 'js', '💻', '⌨️', '🖱️', '🌿']
 
 // deterministic pseudo-random so layout is stable between renders
 const rand = (seed) => {
