@@ -197,7 +197,9 @@ export default function Contact() {
               ['github', 'GitHub'],
               ['linkedin', 'LinkedIn'],
               ['instagram', 'Instagram'],
-            ].map(([k, label], i) => (
+            ]
+              .filter(([k]) => profile.socials[k])
+              .map(([k, label], i) => (
               <motion.a
                 key={k}
                 href={profile.socials[k]}

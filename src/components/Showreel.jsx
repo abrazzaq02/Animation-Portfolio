@@ -6,7 +6,7 @@ import Icon from './Icons.jsx'
 import { dedication, education, profile, projects, showreel, skills } from '../data/portfolio.js'
 
 /* ════════════════════════════════════════════════════════════════════
-   40-second showreel — ONE GSAP master timeline.
+   Intro animation — ONE looping GSAP master timeline (40s per loop).
    Labels: intro · hello · about · skills · projects · education · creative · contact · outro
    Edit timings in CHAPTERS; edit the character's blocking in GIRL_POS / GIRL_ACTING.
    ════════════════════════════════════════════════════════════════════ */
@@ -148,7 +148,6 @@ const Scenes = memo(function Scenes() {
         <div className="sr-intro__reflect" aria-hidden="true">
           <span>PORTFOLIO</span>
         </div>
-        <p className="sr-intro__tag">✦ a creative CS journey ✦</p>
       </div>
 
       {/* 4–8 · HELLO */}
@@ -167,7 +166,7 @@ const Scenes = memo(function Scenes() {
           <h2 className="sr-hello__name">
             <Split text={firstName} />
           </h2>
-          <p className="sr-hello__role">COMPUTER SCIENCE STUDENT</p>
+          <p className="sr-hello__role">{profile.role.toUpperCase()}</p>
           <p className="sr-hello__sub">
             {profile.subtitle.split('|').map((s) => (
               <span key={s}>{s.trim()}</span>
@@ -375,15 +374,17 @@ const Scenes = memo(function Scenes() {
           <li className="sr-contact__item">
             <Icon name="mail" /> {profile.email}
           </li>
-          <li className="sr-contact__item">
-            <Icon name="github" /> GitHub
-          </li>
-          <li className="sr-contact__item">
-            <Icon name="linkedin" /> LinkedIn
-          </li>
-          <li className="sr-contact__item">
-            <Icon name="instagram" /> Instagram
-          </li>
+          {[
+            ['linkedin', 'LinkedIn'],
+            ['github', 'GitHub'],
+            ['instagram', 'Instagram'],
+          ]
+            .filter(([k]) => profile.socials[k])
+            .map(([k, label]) => (
+              <li className="sr-contact__item" key={k}>
+                <Icon name={k} /> {label}
+              </li>
+            ))}
         </ul>
       </div>
 
@@ -447,8 +448,7 @@ function buildTimeline(root, girl, portrait) {
   tl.fromTo(q('.sr-intro__reflect'), { autoAlpha: 0, yPercent: -20 }, { autoAlpha: 1, yPercent: 0, duration: 1.2 }, 1.0)
   tl.fromTo(q('.sr-floaters span'), { scale: 0, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, stagger: 0.06, duration: 0.6, ease: 'back.out(2)' }, 0.6)
   tl.to(girl, { '--gy': P.intro.y, duration: 1.3, ease: 'back.out(1.3)' }, 1.1)
-  tl.fromTo(q('.sr-intro__tag'), { autoAlpha: 0, y: 14 }, { autoAlpha: 1, y: 0 }, 2.1)
-  out([q('.sr-intro__title'), q('.sr-intro__reflect'), q('.sr-intro__tag')], 3.55)
+  out([q('.sr-intro__title'), q('.sr-intro__reflect')], 3.55)
 
   /* 4–8 hello */
   show('hello', 3.9, 8)
@@ -557,33 +557,17 @@ function buildTimeline(root, girl, portrait) {
 
 /* ───────────── component ───────────── */
 
-const fmt = (t) => `0:${String(Math.floor(t)).padStart(2, '0')}`
-
 export default function Showreel() {
   const stageRef = useRef(null)
   const girlRef = useRef(null)
   const tlRef = useRef(null)
-  const scrubRef = useRef(null)
-  const fillRef = useRef(null)
-  const timeRef = useRef(null)
-  const state = useRef({ progress: 0, wantPlay: true, inView: false, ready: false, dragging: false })
-  const [playing, setPlaying] = useState(false)
-  const [ended, setEnded] = useState(false)
-  const [chapter, setChapter] = useState('intro')
+  const state = useRef({ progress: 0, inView: false, ready: false, reduce: false })
   const [acting, setActing] = useState(GIRL_ACTING[0][1])
   const actingKey = useRef('')
 
-  const syncUI = useCallback((tl) => {
-    const t = tl.time()
-    const p = t / DURATION
-    state.current.progress = p
-    if (fillRef.current) fillRef.current.style.transform = `scaleX(${p})`
-    if (scrubRef.current && !state.current.dragging) scrubRef.current.value = Math.round(p * 1000)
-    if (timeRef.current) timeRef.current.textContent = fmt(t)
-    let ch = CHAPTERS[0].id
-    for (const c of CHAPTERS) if (t >= c.at) ch = c.id
-    setChapter(ch)
-    const a = actingAt(t)
+  const syncActing = useCallback((tl) => {
+    state.current.progress = tl.progress()
+    const a = actingAt(tl.time())
     const key = JSON.stringify(a)
     if (key !== actingKey.current) {
       actingKey.current = key
@@ -591,182 +575,72 @@ export default function Showreel() {
     }
   }, [])
 
-  // build the master timeline (rebuilt for portrait ↔ landscape, keeping progress)
+  const run = useCallback(() => {
+    const tl = tlRef.current
+    const s = state.current
+    if (!tl) return
+    if (s.ready && s.inView && !s.reduce) tl.play()
+    else tl.pause()
+  }, [])
+
+  // build the master timeline (rebuilt for portrait ↔ landscape, keeping progress); it loops forever
   useLayoutEffect(() => {
     const mm = gsap.matchMedia()
     mm.add({ portrait: '(max-width: 720px)', landscape: '(min-width: 721px)' }, (ctx) => {
       const tl = buildTimeline(stageRef.current, girlRef.current, ctx.conditions.portrait)
-      tl.eventCallback('onUpdate', () => syncUI(tl))
+      tl.eventCallback('onUpdate', () => syncActing(tl))
       tl.eventCallback('onComplete', () => {
-        setEnded(true)
-        setPlaying(false)
+        tl.restart()
+        run()
       })
       tl.progress(state.current.progress)
-      syncUI(tl)
+      syncActing(tl)
       tlRef.current = tl
-      if (state.current.ready && state.current.inView && state.current.wantPlay && tl.progress() < 1) {
-        tl.play()
-        setPlaying(true)
-      }
+      run()
       return () => tl.kill()
     })
     return () => mm.revert()
-  }, [syncUI])
+  }, [syncActing, run])
 
-  // autoplay once fonts are ready and the reel is on screen; pause when scrolled away
+  // start once fonts are ready and the animation is on screen; rest while scrolled away
   useEffect(() => {
     const s = state.current
-    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    if (reduce) {
-      s.wantPlay = false
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      s.reduce = true
       tlRef.current?.seek(3.8)
-    }
-    const tryPlay = () => {
-      const tl = tlRef.current
-      if (!tl) return
-      if (s.ready && s.inView && s.wantPlay && tl.progress() < 1) {
-        tl.play()
-        setPlaying(true)
-      } else if (!tl.paused()) {
-        tl.pause()
-        setPlaying(false)
-      }
     }
     const io = new IntersectionObserver(([e]) => {
       s.inView = e.isIntersecting
-      tryPlay()
-    }, { threshold: 0.35 })
+      run()
+    }, { threshold: 0.2 })
     io.observe(stageRef.current)
     let alive = true
     Promise.all([document.fonts?.ready, new Promise((r) => setTimeout(r, 1800))]).then(() => {
       if (!alive) return
       s.ready = true
-      tryPlay()
+      run()
     })
     return () => {
       alive = false
       io.disconnect()
     }
-  }, [])
-
-  const toggle = () => {
-    const tl = tlRef.current
-    if (!tl) return
-    if (ended || tl.progress() >= 1) return replay()
-    if (tl.paused()) {
-      state.current.wantPlay = true
-      tl.play()
-      setPlaying(true)
-    } else {
-      state.current.wantPlay = false
-      tl.pause()
-      setPlaying(false)
-    }
-  }
-  const replay = () => {
-    setEnded(false)
-    state.current.wantPlay = true
-    tlRef.current?.restart()
-    setPlaying(true)
-  }
-  const goTo = (label) => {
-    const tl = tlRef.current
-    if (!tl) return
-    setEnded(false)
-    state.current.wantPlay = true
-    tl.play(label)
-    setPlaying(true)
-  }
-  const onScrub = (e) => {
-    const tl = tlRef.current
-    if (!tl) return
-    state.current.dragging = true
-    setEnded(false)
-    tl.pause()
-    tl.progress(e.target.value / 1000)
-  }
-  const endScrub = () => {
-    state.current.dragging = false
-    const tl = tlRef.current
-    if (tl && state.current.wantPlay && tl.progress() < 1) {
-      tl.play()
-      setPlaying(true)
-    } else setPlaying(false)
-  }
-  const skip = () => {
-    state.current.wantPlay = false
-    tlRef.current?.pause()
-    setPlaying(false)
-    document.getElementById('home')?.scrollIntoView({ behavior: 'smooth' })
-  }
+  }, [run])
 
   return (
-    <section id="showreel" className="sr" aria-label="Animated portfolio showreel">
+    <section id="showreel" className="sr" aria-label={`Animated introduction to ${profile.name}`}>
       <div className="sr__frame">
-        <div className="sr__stage" ref={stageRef} onClick={toggle}>
+        <div className="sr__stage" ref={stageRef}>
           <div className="sr__bg" aria-hidden="true" />
           <div className="sr__grain" aria-hidden="true" />
           <Scenes />
           <div className="sr__girl" ref={girlRef} aria-hidden="true">
             <Girl pose={acting.pose} mood={acting.mood} look={acting.look} holding={acting.holding || null} />
           </div>
-          {ended && (
-            <div className="sr__end" onClick={(e) => e.stopPropagation()}>
-              <button className="btn btn--primary" onClick={replay}>
-                <Icon name="replay" /> Replay
-              </button>
-              <button className="btn btn--ghost" onClick={skip}>
-                Explore the portfolio <Icon name="down" />
-              </button>
-            </div>
-          )}
         </div>
       </div>
-
-      <div className="sr__controls">
-        <button className="sr__play" onClick={toggle} aria-label={playing ? 'Pause showreel' : 'Play showreel'}>
-          <Icon name={ended ? 'replay' : playing ? 'pause' : 'play'} />
-        </button>
-        <div className="sr__track">
-          <div className="sr__rail">
-            <span className="sr__fill" ref={fillRef} />
-            {CHAPTERS.slice(1).map((c) => (
-              <i key={c.id} className="sr__tick" style={{ left: `${(c.at / DURATION) * 100}%` }} />
-            ))}
-          </div>
-          <input
-            ref={scrubRef}
-            className="sr__scrub"
-            type="range"
-            min="0"
-            max="1000"
-            defaultValue="0"
-            aria-label="Showreel position"
-            onInput={onScrub}
-            onPointerUp={endScrub}
-            onKeyUp={endScrub}
-            onBlur={() => (state.current.dragging = false)}
-          />
-          <div className="sr__chapters">
-            {CHAPTERS.map((c) => (
-              <button
-                key={c.id}
-                className={chapter === c.id ? 'is-on' : ''}
-                style={{ left: `${(c.at / DURATION) * 100}%` }}
-                onClick={() => goTo(c.id)}
-              >
-                {c.label}
-              </button>
-            ))}
-          </div>
-        </div>
-        <span className="sr__time">
-          <span ref={timeRef}>0:00</span> / {fmt(DURATION)}
-        </span>
-        <button className="sr__skip" onClick={skip}>
-          Skip <Icon name="skip" />
-        </button>
-      </div>
+      <a className="sr__more" href="#home" aria-label="Scroll to the portfolio">
+        <Icon name="down" />
+      </a>
     </section>
   )
 }
