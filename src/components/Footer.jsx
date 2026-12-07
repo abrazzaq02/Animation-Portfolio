@@ -100,11 +100,14 @@ export default function Footer() {
 
       <div className="footer__inner">
         <div className="footer__brand">
-          <span className="footer__heart">💗</span>
+          <span className="footer__heart">💚</span>
           <h3>{profile.name}</h3>
           <p>{profile.subtitle}</p>
           <a className="footer__email" href={`mailto:${profile.email}`}>
             <Icon name="mail" /> {profile.email}
+          </a>
+          <a className="footer__email" href={profile.cv} target="_blank" rel="noreferrer">
+            <Icon name="pdf" /> Download my CV
           </a>
         </div>
         <nav className="footer__nav" aria-label="Footer">

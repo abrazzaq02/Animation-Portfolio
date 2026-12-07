@@ -270,7 +270,7 @@ const Scenes = memo(function Scenes() {
           <div className="sr-edu__line">
             <i />
           </div>
-          {education.map((e) => (
+          {education.filter((e) => e.reel !== false).map((e) => (
             <div className="sr-edu__item" key={e.title}>
               <span className="sr-edu__dot" />
               <small>{e.year}</small>

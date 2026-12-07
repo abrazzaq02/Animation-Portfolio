@@ -4364,3 +4364,14 @@ body.certbox-open .to-top {
     max-height: calc(100svh - 230px);
   }
 }
+
+/* CV link in the contact panel */
+.contact__cv small {
+  margin-left: auto;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+}
+.footer__brand .footer__email + .footer__email {
+  margin-left: 18px;
+}
