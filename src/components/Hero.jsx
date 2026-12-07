@@ -141,7 +141,7 @@ function DeskScene() {
             fill="#9ADDC9"
           />
           <text x="110" y="108" textAnchor="middle" fontFamily="JetBrains Mono" fontSize="9" fill="#77B5A2">
-            {'<code with love/>'}
+            {'<hello, world/>'}
           </text>
           <path d="M4 128 h212 l-10 14 h-192 z" fill="#CFEEE5" stroke="#B4E1D4" strokeWidth="2" />
           {/* stickers */}
@@ -176,7 +176,7 @@ function DeskScene() {
   )
 }
 
-const WORDS = ['Eat.', 'Sleep.', 'Code.', 'Repeat.']
+const WORDS = ['Learn.', 'Build.', 'Pitch.', 'Repeat.']
 
 export default function Hero() {
   const ref = useRef(null)
@@ -236,7 +236,7 @@ export default function Hero() {
           ))}
         </motion.p>
 
-        <div className="hero__mantra" aria-label="Eat. Sleep. Code. Repeat.">
+        <div className="hero__mantra" aria-label="Learn. Build. Pitch. Repeat.">
           {WORDS.map((w, i) => (
             <motion.span
               key={w}

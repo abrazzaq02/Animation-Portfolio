@@ -1,10 +1,11 @@
 import { motion } from 'framer-motion'
 import { useState } from 'react'
-import { dedication } from '../data/portfolio.js'
+import { profile } from '../data/portfolio.js'
 import Girl from './Girl.jsx'
-import { AnimatedText } from './ui.jsx'
+import { AnimatedText, Button } from './ui.jsx'
+import Icon from './Icons.jsx'
 
-const KEEP = ['KEEP DREAMING.', 'KEEP CREATING.', 'KEEP CODING.']
+const KEEP = ['STILL LEARNING.', 'STILL BUILDING.', 'ALWAYS UP FOR A CHALLENGE.']
 
 /** Final "thank you" scene with the character waving goodbye. */
 export default function Outro() {
@@ -20,7 +21,7 @@ export default function Outro() {
       </div>
 
       <div className="outro__card">
-        <AnimatedText as="h2" text="THANK YOU FOR VISITING!" className="outro__thanks" stagger={0.03} />
+        <AnimatedText as="h2" text="THANKS FOR STOPPING BY!" className="outro__thanks" stagger={0.03} />
         <p className="outro__keep">
           {KEEP.map((k, i) => (
             <motion.span
@@ -49,15 +50,28 @@ export default function Outro() {
         </motion.div>
 
         <motion.p
-          className="outro__sig"
-          initial={{ clipPath: 'inset(0 100% 0 0)' }}
-          whileInView={{ clipPath: 'inset(0 0% 0 0)' }}
+          className="outro__note"
+          initial={{ opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 1.4, delay: 1.4, ease: 'easeInOut' }}
+          transition={{ delay: 1.2, duration: 0.6 }}
         >
-          Made with Love for {dedication.for} ♡
+          If something here caught your eye, I'd really like to hear from you.
         </motion.p>
-        {dedication.from && <p className="outro__from">— from {dedication.from}</p>}
+        <motion.div
+          className="outro__actions"
+          initial={{ opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ delay: 1.4, duration: 0.6 }}
+        >
+          <Button href="#contact" onClick={(e) => (e.preventDefault(), document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' }))}>
+            Say hello <span aria-hidden>👋</span>
+          </Button>
+          <Button href={profile.cv} variant="ghost" target="_blank" rel="noreferrer" mood="wave">
+            <Icon name="pdf" /> View my CV
+          </Button>
+        </motion.div>
       </div>
     </section>
   )

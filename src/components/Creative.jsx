@@ -56,7 +56,7 @@ export default function Creative() {
       </div>
 
       <div className="cre__head">
-        <span className="section-title__eyebrow">🎨 Creative Personality</span>
+        <span className="section-title__eyebrow">🎨 Off the clock</span>
         <h2 className="cre__big" aria-label={LETTERS}>
           {LETTERS.split(' ').map((w, wi) => (
             <span className="cre__word" key={wi} aria-hidden="true">
@@ -68,7 +68,7 @@ export default function Creative() {
             </span>
           ))}
         </h2>
-        <AnimatedText as="p" text="Turning Ideas Into Reality." className="cre__tag" stagger={0.03} />
+        <AnimatedText as="p" text="Ideas are fun. Making them real is better." className="cre__tag" stagger={0.03} />
       </div>
 
       <div className="cre__stage">
@@ -111,7 +111,7 @@ export default function Creative() {
             <rect x="22" y="6" width="176" height="118" rx="12" fill="#fff" stroke="#B4E1D4" strokeWidth="3" />
             <path className="laptop__logo" d="M110 82 C96 72 88 64 88 55 a10 10 0 0 1 22 -3 a10 10 0 0 1 22 3 c0 9 -8 17 -22 27z" fill="#9ADDC9" />
             <text x="110" y="108" textAnchor="middle" fontFamily="JetBrains Mono" fontSize="9" fill="#6ABAA2">
-              {'<dream big/>'}
+              {'<keep learning/>'}
             </text>
             <path d="M4 128 h212 l-10 14 h-192 z" fill="#CFEEE5" stroke="#B4E1D4" strokeWidth="2" />
           </svg>

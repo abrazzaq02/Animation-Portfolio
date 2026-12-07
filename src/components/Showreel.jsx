@@ -3,7 +3,7 @@ import gsap from 'gsap'
 import Girl from './Girl.jsx'
 import Cover from './Covers.jsx'
 import Icon from './Icons.jsx'
-import { dedication, education, profile, projects, showreel, skills } from '../data/portfolio.js'
+import { education, profile, projects, showreel, skills } from '../data/portfolio.js'
 
 /* ════════════════════════════════════════════════════════════════════
    Intro animation — ONE looping GSAP master timeline (40s per loop).
@@ -339,7 +339,7 @@ const Scenes = memo(function Scenes() {
           <span className="sr-desk__plant">🪴</span>
         </div>
         <p className="sr-cre__tag">
-          <Split text="Turning Ideas Into Reality." />
+          <Split text="Ideas are fun. Making them real is better." />
         </p>
       </div>
 
@@ -399,12 +399,12 @@ const Scenes = memo(function Scenes() {
         </div>
         <div className="sr-outro__content">
           <h2 className="sr-outro__thanks">
-            <Split text="THANK YOU FOR VISITING!" />
+            <Split text="THANKS FOR STOPPING BY!" />
           </h2>
           <p className="sr-outro__keep">
-            <span>KEEP DREAMING.</span> <span>KEEP CREATING.</span> <span>KEEP CODING.</span>
+            <span>STILL LEARNING.</span> <span>STILL BUILDING.</span> <span>ALWAYS UP FOR A CHALLENGE.</span>
           </p>
-          <p className="sr-outro__sig">Made with Love for {dedication.for} ♡</p>
+          <p className="sr-outro__sig">Scroll down to see the rest ↓</p>
         </div>
       </div>
 
