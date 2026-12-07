@@ -182,7 +182,7 @@ export default function Hero() {
   const ref = useRef(null)
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end start'] })
   const textY = useTransform(scrollYProgress, [0, 1], [0, 140])
-  const fade = useTransform(scrollYProgress, [0, 0.8], [1, 0])
+  const fade = useTransform(scrollYProgress, [0.45, 0.95], [1, 0])
 
   const scrollTo = (id) => (e) => {
     e.preventDefault()
