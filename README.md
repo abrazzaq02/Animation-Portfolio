@@ -16,7 +16,7 @@ The site opens with a looping animated story driven by **one GSAP master timelin
 | 23–27s | `education` | "MY LEARNING JOURNEY" timeline drawing itself |
 | 27–32s | `creative` | Character coding, HTML/CSS windows, butterflies, **DREAM BIG** |
 | 32–36s | `contact` | "LET'S CONNECT!" envelope opens and releases hearts |
-| 36–40s | `outro` | "THANK YOU FOR VISITING!" + signature, fade to sparkles |
+| 36–40s | `outro` | "THANKS FOR STOPPING BY!" and a nudge to scroll down, fade to sparkles |
 
 It plays like an animation, not a video: no player controls, it loops on its own, rests while scrolled off screen, and a scroll cue leads into the portfolio. 16:9 on desktop, a recomposed 9:16 layout on phones; respects `prefers-reduced-motion`.
 Timings live in `CHAPTERS`, the character's positions in `GIRL_POS` and her actions in `GIRL_ACTING`.
@@ -42,7 +42,7 @@ npm run build    # production build in dist/
 
 ## 🎀 Make it yours
 
-All text lives in **`src/data/portfolio.js`** — including the best friend's name for the signature (`dedication.for`), her profile photo (`profile.photo`, file in `public/photo.jpg`), the intro animation content (`showreel`) — your name, email, university, social links (leave one `''` to hide its icon), skills, projects, education and achievements. Change it there and every section updates.
+All text lives in **`src/data/portfolio.js`** — including her profile photo (`profile.photo`, file in `public/photo.jpg`), the intro animation content (`showreel`) — your name, email, university, social links (leave one `''` to hide its icon), skills, projects, education and achievements. Change it there and every section updates.
 
 The contact form validates input. With no setup it opens the visitor's email app addressed to `profile.email`. To receive messages straight in your inbox, create a free form at Formspree or Web3Forms and paste its URL into `contactForm.endpoint` (plus `accessKey` for Web3Forms).
 

@@ -125,7 +125,7 @@ export default function Footer() {
           ))}
         </div>
         <p className="footer__credit">
-          Designed &amp; Created with <span className="beat">♥</span> Love by <strong>{profile.name}</strong> · © {new Date().getFullYear()}
+          © {new Date().getFullYear()} <strong>{profile.name}</strong> · {profile.location}
         </p>
         <motion.button className="footer__top" onClick={toTop} whileHover={{ y: -6 }} whileTap={{ scale: 0.92 }}>
           <span className="footer__top-icon">

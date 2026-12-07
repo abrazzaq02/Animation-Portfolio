@@ -24,12 +24,6 @@ export const profile = {
   },
 }
 
-// The signature shown at the end of the intro animation and in the outro: "Made with Love for … ♡"
-export const dedication = {
-  for: 'Aaisha Kalwar',
-  from: 'Your Bestie',
-}
-
 // Contact form delivery.
 // Leave endpoint '' → the form opens the visitor's email app (works everywhere, no setup).
 // Or paste a form-backend URL to receive messages directly in your inbox, e.g.
