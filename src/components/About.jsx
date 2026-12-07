@@ -154,7 +154,13 @@ export default function About() {
                 <Icon name="uni" /> {profile.university}
               </span>
               <span>
+                <Icon name="grad" /> Graduating {profile.graduation}
+              </span>
+              <span>
                 <Icon name="pin" /> {profile.location}
+              </span>
+              <span>
+                <Icon name="web" /> {profile.languages}
               </span>
             </p>
           </Reveal>

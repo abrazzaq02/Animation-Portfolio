@@ -9,14 +9,18 @@ export const profile = {
   subtitle: 'Web developer | Hackathon regular | Learning to build with AI',
   email: 'aaishakalwar@gmail.com',
   location: 'Sukkur, Sindh, Pakistan',
-  university: 'Sukkur IBA University',
+  university: 'Begum Nusrat Bhutto Women University Sukkur',
+  graduation: 'April 2027',
+  languages: 'Urdu (native) · Sindhi · English',
+  // CV file in /public, opened by the "View CV" buttons
+  cv: `${import.meta.env.BASE_URL}Aaisha_Kalwar_CV.pdf`,
   // Profile photo in /public. Leave '' to show only the illustrated character.
   photo: `${import.meta.env.BASE_URL}photo.jpg`,
   // Leave a link '' to hide that icon everywhere.
   socials: {
     linkedin: 'https://www.linkedin.com/in/aaishakalwar/',
     github: '',
-    instagram: '',
+    instagram: 'https://www.instagram.com/aaisha.rehman_/',
   },
 }
 
@@ -49,16 +53,16 @@ export const navLinks = [
 
 export const about = {
   intro:
-    "Hi, I'm Aaisha! I'm a computer science student from Sukkur, and I love the moment an idea turns into something people can actually use. So far I've worked in the IT departments at Sukkur Beverages (a PepsiCo International franchise), SRSO and icreativez, and the project I built at Sukkur Beverages won Best Project in the IT Department.",
+    "Hi, I'm Aaisha! I'm studying for my BS in Computer Science at Begum Nusrat Bhutto Women University Sukkur (graduating April 2027), and I love the moment an idea turns into something people can actually use. I've interned in the MIS department at Sukkur Beverages (a PepsiCo International franchise), where I came first in the interdepartmental interns' competition, and in IT at SRSO and icreativez.",
   more:
-    "Whenever I can, I join a hackathon. This year that meant 24 hours with my team Bug Hunters at Open Hack '26, then four days building AI products at the NYLP x AI Hackathon. Along the way I've picked up web development and gaming & animation at Sukkur IBA University, and learned how to pitch an idea at an EF Hult Prize workshop. If you have an internship or a project where I can learn and help, I'd love to hear about it.",
+    "Whenever I can, I join a hackathon. This year that meant 24 hours with my team Bug Hunters at Open Hack '26, then four days building AI products at the NYLP x AI Hackathon. I've also trained in Python, web development, MS Office and gaming & animation at Sukkur IBA University, and learned how to pitch an idea at an EF Hult Prize workshop. If you have an internship or a project where I can learn and help, I'd love to hear about it.",
   interests: [
     { label: 'Programming', icon: 'code' },
-    { label: 'Web Development', icon: 'web' },
-    { label: 'Gaming & Animation', icon: 'design' },
-    { label: 'AI Products', icon: 'brain' },
+    { label: 'Web Experimenting', icon: 'web' },
+    { label: 'Graphic Designing', icon: 'design' },
+    { label: 'Open Source', icon: 'github' },
     { label: 'Hackathons', icon: 'puzzle' },
-    { label: 'Innovation & Pitching', icon: 'tech' },
+    { label: 'AI Products', icon: 'brain' },
   ],
   stats: [
     { value: 3, suffix: '', label: 'Internships' },
@@ -68,17 +72,18 @@ export const about = {
   ],
 }
 
+// Skills from the CV. level = how comfortable I am (0–100); adjust freely.
 export const skills = [
-  { name: 'HTML', level: 95, icon: 'html', color: '#2F7562' },
-  { name: 'CSS', level: 90, icon: 'css', color: '#2A6B84' },
-  { name: 'JavaScript', level: 85, icon: 'js', color: '#3B7F4E' },
-  { name: 'Python', level: 85, icon: 'python', color: '#1F6F5C' },
-  { name: 'C++', level: 75, icon: 'cpp', color: '#4F6F2F' },
-  { name: 'Java', level: 75, icon: 'java', color: '#2C5F7A' },
-  { name: 'React', level: 80, icon: 'react', color: '#2E7D6B' },
-  { name: 'UI/UX Design', level: 85, icon: 'figma', color: '#5A6E2E' },
-  { name: 'Database Management', level: 70, icon: 'db', color: '#2A5E50' },
-  { name: 'Problem Solving', level: 90, icon: 'brain', color: '#3A7363' },
+  { name: 'HTML', level: 90, icon: 'html', color: '#2F7562' },
+  { name: 'CSS', level: 85, icon: 'css', color: '#2A6B84' },
+  { name: 'JavaScript', level: 75, icon: 'js', color: '#3B7F4E' },
+  { name: 'Python', level: 75, icon: 'python', color: '#1F6F5C' },
+  { name: 'Java', level: 70, icon: 'java', color: '#4F6F2F' },
+  { name: 'C Language', level: 70, icon: 'c', color: '#2C5F7A' },
+  { name: 'MS Word', level: 90, icon: 'word', color: '#2A5E8A' },
+  { name: 'MS Excel', level: 85, icon: 'excel', color: '#2E7D4F' },
+  { name: 'MS PowerPoint', level: 90, icon: 'powerpoint', color: '#8A4B2B' },
+  { name: 'Problem Solving', level: 80, icon: 'brain', color: '#3A7363' },
 ]
 
 // category: 'ai' | 'web' | 'app'  ·  cover: which illustrated cover to draw (see components/Covers.jsx)
@@ -159,13 +164,45 @@ export const projects = [
   },
 ]
 
+// reel: false keeps an entry out of the short timeline in the intro animation.
 export const education = [
+  {
+    year: '2018 – 2019',
+    title: 'SSC (Matriculation)',
+    place: 'The Educators, Ghotki Campus',
+    text: 'Where it all started, and where I first got curious about computers.',
+    icon: 'school',
+    reel: false,
+  },
+  {
+    year: '2020 – 2021',
+    title: 'HSSC (Intermediate)',
+    place: 'The Career College, Ghotki Campus',
+    text: 'Two years that made me sure I wanted to study computer science.',
+    icon: 'book',
+    reel: false,
+  },
+  {
+    year: 'May 2023 – Apr 2027',
+    title: 'BS Computer Science',
+    place: 'Begum Nusrat Bhutto Women University Sukkur',
+    text: 'My degree, graduating in April 2027. Programming, web development, databases and everything in between.',
+    icon: 'grad',
+  },
   {
     year: 'Jun – Jul 2024',
     title: 'Web Development & MS Office',
     place: 'Sukkur IBA University · EDC',
     text: 'Two months of Web Development and MS Office Specialization at the Executive Development Center, side by side.',
     icon: 'book',
+    reel: false,
+  },
+  {
+    year: 'Jul – Sep 2025',
+    title: 'MIS Internship',
+    place: 'Sukkur Beverages (PepsiCo International franchise)',
+    text: "Data quality checks, system tracking and enterprise software in the MIS department. I took first position in the interdepartmental interns' competition.",
+    icon: 'uni',
   },
   {
     year: '2025',
@@ -173,6 +210,7 @@ export const education = [
     place: 'Sindh Rural Support Organization, Sukkur',
     text: 'Four weeks in the IT department. They described me as hardworking, dedicated and proficient, which meant a lot.',
     icon: 'uni',
+    reel: false,
   },
   {
     year: 'Jul 2026',
@@ -194,21 +232,22 @@ export const education = [
     place: 'EF Hult Prize',
     text: 'An online workshop with students from Bangladesh and Pakistan on finding good ideas and pitching them.',
     icon: 'grad',
+    reel: false,
   },
 ]
 
 export const courses = [
+  'Python Development',
   'Web Development',
   'MS Office Specialization',
   'Gaming & Animation',
   'Building AI Products',
   'Ideation & Pitching',
-  'IT Department Operations',
 ]
 
 export const certifications = [
-  'Certificate of Distinction: Best Project, IT Department · Roshan Kal, Sukkur Beverages',
-  'Certificate of Achievement: IT Internship · Sukkur Beverages Pvt Ltd (PepsiCo International franchise)',
+  "Certificate of Distinction: First Position, Interns' Competition · Sukkur Beverages",
+  'Certificate of Achievement: MIS Internship · Sukkur Beverages Pvt Ltd (PepsiCo International franchise, Jul – Sep 2025)',
   'Experience Certificate: 4-Week IT Internship · SRSO (Aug 2025)',
   'Certificate of Excellence: 3-Month Internship · icreativez (Jul 2026)',
   'Gaming & Animation: IT Industry Readiness Bootcamp · Sukkur IBA University',
@@ -223,8 +262,8 @@ export const certifications = [
 // Certificate pictures shown in the "Certificates" gallery. Files live in public/certificates/
 // (each has a smaller "<file>-thumb.jpg" for the grid). verify: optional link to an online check.
 export const certificates = [
-  { file: 'roshan-kal-best-project', title: 'Certificate of Distinction: Best Project', issuer: 'Roshan Kal · Sukkur Beverages Pvt Ltd', date: 'IT Department', tag: 'Award' },
-  { file: 'roshan-kal-internship', title: 'Certificate of Achievement: IT Internship', issuer: 'Sukkur Beverages Pvt Ltd (PepsiCo International franchise)', date: 'Internship', tag: 'Internship' },
+  { file: 'roshan-kal-best-project', title: 'Certificate of Distinction: Best Project', issuer: 'Roshan Kal · Sukkur Beverages Pvt Ltd', date: "1st position, interns' competition", tag: 'Award' },
+  { file: 'roshan-kal-internship', title: 'Certificate of Achievement: MIS Internship', issuer: 'Sukkur Beverages Pvt Ltd (PepsiCo International franchise)', date: 'Jul – Sep 2025', tag: 'Internship' },
   { file: 'icreativez-internship', title: 'Certificate of Excellence: 3-Month Internship', issuer: 'icreativez Technologies', date: '21 July 2026', tag: 'Internship' },
   { file: 'srso-experience', title: 'Experience Certificate: 4-Week IT Internship', issuer: 'Sindh Rural Support Organization (SRSO)', date: '1 August 2025', tag: 'Internship' },
   { file: 'nylp-ai-hackathon-2026', title: 'NYLP x AI Hackathon 2026: Building AI Products', issuer: 'National Youth Leadership Programme (NYLP)', date: '15–18 October 2026', tag: 'Hackathon' },
@@ -246,7 +285,7 @@ export const certificates = [
 export const achievements = [
   {
     title: 'Best Project Award',
-    text: 'My project was chosen as the best in the IT Department at Sukkur Beverages, and it came with a Certificate of Distinction.',
+    text: "I took first position in the interdepartmental interns' competition at Sukkur Beverages, with my project named the best in the IT Department.",
     tag: 'Award',
     icon: 'trophy',
   },
@@ -270,7 +309,7 @@ export const achievements = [
   },
   {
     title: 'IT Internships',
-    text: 'Real, hands-on time in the IT departments of Sukkur Beverages (a PepsiCo International franchise) and SRSO.',
+    text: 'Hands-on time in the MIS department at Sukkur Beverages (a PepsiCo International franchise) and the IT department at SRSO.',
     tag: 'Experience',
     icon: 'uni',
   },
@@ -284,10 +323,10 @@ export const achievements = [
 
 // Content used by the intro animation at the top of the site.
 export const showreel = {
-  aboutIntro: 'A CS student from Sukkur who loves turning ideas into things people can use.',
+  aboutIntro: 'A BS Computer Science student at Begum Nusrat Bhutto Women University Sukkur, graduating April 2027.',
   about: [
-    ['💻', 'Interned in IT at Sukkur Beverages, SRSO and icreativez'],
-    ['🏆', 'My project won Best Project in the IT Department'],
+    ['💻', 'Interned at Sukkur Beverages (MIS), SRSO and icreativez'],
+    ['🏆', "First position in the interns' competition"],
     ['🤖', "Joined NYLP x AI 2026 and Open Hack '26"],
     ['🎮', 'Learned gaming & animation and web development'],
     ['🚀', 'Practising how to pitch ideas with EF Hult Prize'],

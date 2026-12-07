@@ -191,6 +191,9 @@ export default function Contact() {
           <div className="contact__line glass">
             <Icon name="pin" /> {profile.location}
           </div>
+          <a className="contact__line contact__cv glass" href={profile.cv} target="_blank" rel="noreferrer">
+            <Icon name="pdf" /> My CV (PDF) <small>View or download</small>
+          </a>
 
           <div className="socials">
             {[
