@@ -94,7 +94,7 @@ function AIChat() {
       <rect className="cv-pop" x="106" y="86" width="140" height="30" rx="12" fill="#F7F5F0" />
       <text x="116" y="99" fontFamily="Poppins, sans-serif" fontSize="7.6" fill="#54605C">Hi! What shall we</text>
       <text x="116" y="110" fontFamily="Poppins, sans-serif" fontSize="7.6" fill="#54605C">learn today? ✨</text>
-      <rect className="cv-pop cv-d1" x="176" y="124" width="118" height="24" rx="12" fill={`url(#${id('pink')})`} />
+      <rect className="cv-pop cv-d1" x="176" y="124" width="118" height="24" rx="12" fill="#2F7562" />
       <text x="186" y="139.5" fontFamily="Poppins, sans-serif" fontSize="7.6" fontWeight="600" fill="#fff">Explain recursion 🤔</text>
       <rect className="cv-pop cv-d2" x="106" y="156" width="160" height="30" rx="12" fill="#F7F5F0" />
       <text x="116" y="169" fontFamily="Poppins, sans-serif" fontSize="7.6" fill="#54605C">A function that calls itself</text>
@@ -180,10 +180,10 @@ function AIVision() {
       </g>
       {/* detection boxes */}
       <rect className="cv-dash" x="62" y="94" width="96" height="114" rx="8" fill="none" stroke="#7DC5B0" strokeWidth="2.5" strokeDasharray="7 5" />
-      <rect x="62" y="80" width="78" height="18" rx="6" fill="#7DC5B0" />
+      <rect x="62" y="80" width="78" height="18" rx="6" fill="#2F7562" />
       <text x="70" y="93" fontFamily="JetBrains Mono, monospace" fontSize="8.5" fontWeight="700" fill="#fff">cat · 98.4%</text>
       <rect className="cv-dash cv-d1" x="170" y="126" width="42" height="74" rx="8" fill="none" stroke="#6ABAA2" strokeWidth="2.5" strokeDasharray="7 5" />
-      <rect x="166" y="112" width="58" height="16" rx="6" fill="#6ABAA2" />
+      <rect x="166" y="112" width="58" height="16" rx="6" fill="#2A6B84" />
       <text x="171" y="123.5" fontFamily="JetBrains Mono, monospace" fontSize="7.5" fontWeight="700" fill="#fff">flower 91%</text>
       {/* results panel */}
       <g filter={`url(#${id('shadow')})`}>
@@ -204,7 +204,7 @@ function AIVision() {
       ))}
       {/* model chip */}
       <g transform="translate(278 194)"><g className="cv-float cv-d1">
-        <rect width="86" height="40" rx="12" fill={`url(#${id('violet')})`} filter={`url(#${id('shadow')})`} />
+        <rect width="86" height="40" rx="12" fill="#2A5E50" filter={`url(#${id('shadow')})`} />
         <text x="12" y="17" fontFamily="JetBrains Mono, monospace" fontSize="8" fontWeight="700" fill="#fff">CNN · v2.1</text>
         <text x="12" y="30" fontFamily="Poppins, sans-serif" fontSize="7" fill="#fff" opacity=".9">accuracy 96.7%</text>
       </g></g>
@@ -385,7 +385,7 @@ function Calculator() {
         <text x="176" y="227.5" textAnchor="middle" fontFamily="Poppins, sans-serif" fontWeight="600" fontSize="9" fill="#54605C">0</text>
         <rect x="202" y="212" width="20" height="24" rx="8" fill="#fff" stroke="#D9EFE8" />
         <text x="212" y="227.5" textAnchor="middle" fontSize="9" fill="#54605C">.</text>
-        <rect x="226" y="212" width="20" height="24" rx="8" fill="#529D86" />
+        <rect x="226" y="212" width="20" height="24" rx="8" fill="#2F7562" />
         <text x="236" y="227.5" textAnchor="middle" fontFamily="Poppins, sans-serif" fontWeight="700" fontSize="10" fill="#fff">=</text>
       </g>
       <Sparkle x={290} y={36} s={1.2} />
