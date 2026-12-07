@@ -4375,3 +4375,19 @@ body.certbox-open .to-top {
 .footer__brand .footer__email + .footer__email {
   margin-left: 18px;
 }
+
+/* outro note + buttons (replaces the old signature) */
+.outro__note {
+  margin: 18px auto 0;
+  max-width: 34ch;
+  font-size: 1.05rem;
+  color: var(--ink-soft);
+  text-align: center;
+}
+.outro__actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 18px;
+}

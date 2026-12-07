@@ -2,7 +2,7 @@ import { motion, useScroll, useTransform } from 'framer-motion'
 import { useRef } from 'react'
 import Girl from './Girl.jsx'
 
-const WORDS = ['HELLO', 'CREATIVE', 'CODING', 'CS STUDENT', 'WELCOME']
+const WORDS = ['HELLO', 'CS STUDENT', 'WEB DEVELOPER', 'HACKATHONS', 'SUKKUR']
 
 function Row({ reverse, outline }) {
   const list = [...WORDS, ...WORDS]
