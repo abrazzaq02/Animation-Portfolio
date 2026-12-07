@@ -1,6 +1,6 @@
-# 🌸 Animation Portfolio — Baby-Pink CS Student Portfolio
+# 🌿 Animation Portfolio — Aaisha Kalwar
 
-A dreamy, fully animated, interactive portfolio for a Computer Science student — a personalised gift for a best friend — built with **React + Vite + GSAP (ScrollTrigger) + Framer Motion**.
+A fully animated, interactive portfolio for Aaisha Kalwar in soft mint, sage and cream (matched to her photo), built with **React + Vite + GSAP (ScrollTrigger) + Framer Motion**.
 
 ## 🎬 Intro animation
 
@@ -23,7 +23,7 @@ Timings live in `CHAPTERS`, the character's positions in `GIRL_POS` and her acti
 
 ## ✨ Highlights
 
-- **Animated student character** (SVG with soft 3D shading) that blinks, breathes, smiles, types on her laptop, walks across the word ribbon and **waves when you hover buttons, cards or scroll to a new section**
+- **Animated character of Aaisha** (SVG with soft 3D shading: mint hijab, sage kurta, glasses) that blinks, breathes, smiles, types on her laptop, walks across the word ribbon and **waves when you hover buttons, cards or scroll to a new section**
 - A small helper character in the corner that comments on each section (desktop)
 - Letter-by-letter headings, floating letters / numbers / code symbols with parallax, hearts, stars and a sparkle cursor trail
 - Moving ribbons with **HELLO · CREATIVE · CODING · CS STUDENT · WELCOME**
@@ -42,7 +42,7 @@ npm run build    # production build in dist/
 
 ## 🎀 Make it yours
 
-All text lives in **`src/data/portfolio.js`** — including the best friend's name for the signature (`dedication.for`), an optional real photo (`profile.photo`), the intro animation content (`showreel`) — your name, email, university, social links (leave one `''` to hide its icon), skills, projects, education and achievements. Change it there and every section updates.
+All text lives in **`src/data/portfolio.js`** — including the best friend's name for the signature (`dedication.for`), her profile photo (`profile.photo`, file in `public/photo.jpg`), the intro animation content (`showreel`) — your name, email, university, social links (leave one `''` to hide its icon), skills, projects, education and achievements. Change it there and every section updates.
 
 The contact form validates input. With no setup it opens the visitor's email app addressed to `profile.email`. To receive messages straight in your inbox, create a free form at Formspree or Web3Forms and paste its URL into `contactForm.endpoint` (plus `accessKey` for Web3Forms).
 

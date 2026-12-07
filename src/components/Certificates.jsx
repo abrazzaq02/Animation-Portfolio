@@ -88,9 +88,9 @@ export default function Certificates() {
   return (
     <section id="certificates" className="section certs">
       <SectionTitle
-        eyebrow="📜 Proof of Work"
+        eyebrow="📜 Certificates"
         title="MY CERTIFICATES"
-        subtitle={`${certificates.length} original certificates awarded to ${profile.name}. Tap any one to see it in full.`}
+        subtitle={`All ${certificates.length} of my certificates, exactly as I received them. Tap one to see it full size.`}
       />
       <div className="certs__grid">
         {certificates.map((c, i) => (
