@@ -31,8 +31,8 @@ import {
   Sparkles,
   SkipForward,
 } from 'lucide-react'
-import { SiHtml5, SiCss3, SiJavascript, SiPython, SiCplusplus, SiReact, SiFigma, SiMysql, SiTensorflow } from 'react-icons/si'
-import { FaJava } from 'react-icons/fa'
+import { SiHtml5, SiCss3, SiJavascript, SiPython, SiCplusplus, SiReact, SiFigma, SiMysql, SiTensorflow, SiC } from 'react-icons/si'
+import { FaJava, FaFileWord, FaFileExcel, FaFilePowerpoint, FaFilePdf } from 'react-icons/fa'
 
 const map = {
   // tech logos
@@ -46,6 +46,11 @@ const map = {
   figma: SiFigma,
   db: SiMysql,
   tf: SiTensorflow,
+  c: SiC,
+  word: FaFileWord,
+  excel: FaFileExcel,
+  powerpoint: FaFilePowerpoint,
+  pdf: FaFilePdf,
   // ui
   brain: Brain,
   code: Code2,
@@ -81,6 +86,6 @@ const map = {
 
 export default function Icon({ name, size, ...props }) {
   const C = map[name] || Code2
-  const isLucide = !['html', 'css', 'js', 'python', 'cpp', 'java', 'react', 'figma', 'db', 'tf'].includes(name)
+  const isLucide = !['html', 'css', 'js', 'python', 'cpp', 'java', 'react', 'figma', 'db', 'tf', 'c', 'word', 'excel', 'powerpoint', 'pdf'].includes(name)
   return isLucide ? <C aria-hidden="true" size={size || '1em'} strokeWidth={2.2} {...props} /> : <C aria-hidden="true" {...props} />
 }
