@@ -21,40 +21,40 @@ function Envelope({ state }) {
       <svg viewBox="0 0 200 160">
         <defs>
           <linearGradient id="env" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#FDE3EE" />
-            <stop offset="100%" stopColor="#F6B6D1" />
+            <stop offset="0%" stopColor="#F6F2EA" />
+            <stop offset="100%" stopColor="#C2EADE" />
           </linearGradient>
           <clipPath id="env-clip">
             <rect x="0" y="-60" width="200" height="114" />
           </clipPath>
         </defs>
-        <rect x="20" y="50" width="160" height="100" rx="14" fill="url(#env)" stroke="#EFA6C8" strokeWidth="3" />
-        <path d="M22 140 L100 96 L178 140" fill="none" stroke="#EFA6C8" strokeWidth="3" strokeLinejoin="round" />
-        <path className="envelope__flap" d="M22 58 L100 112 L178 58 Q178 50 170 50 H30 Q22 50 22 58Z" fill="#F9CFE1" stroke="#EFA6C8" strokeWidth="3" strokeLinejoin="round" />
+        <rect x="20" y="50" width="160" height="100" rx="14" fill="url(#env)" stroke="#B4E1D4" strokeWidth="3" />
+        <path d="M22 140 L100 96 L178 140" fill="none" stroke="#B4E1D4" strokeWidth="3" strokeLinejoin="round" />
+        <path className="envelope__flap" d="M22 58 L100 112 L178 58 Q178 50 170 50 H30 Q22 50 22 58Z" fill="#D7F1E9" stroke="#B4E1D4" strokeWidth="3" strokeLinejoin="round" />
         {/* letter slides up out of the open envelope (clipped so it never shows below the flap line) */}
         <g clipPath="url(#env-clip)">
         <g className="envelope__letter">
-          <rect x="40" y="30" width="120" height="90" rx="8" fill="#fff" stroke="#F2B6CF" strokeWidth="2" />
-          <line x1="56" y1="50" x2="140" y2="50" stroke="#F8C8DC" strokeWidth="4" strokeLinecap="round" />
-          <line x1="56" y1="64" x2="120" y2="64" stroke="#F8C8DC" strokeWidth="4" strokeLinecap="round" />
-          <text x="100" y="92" textAnchor="middle" fontSize="20">💖</text>
+          <rect x="40" y="30" width="120" height="90" rx="8" fill="#fff" stroke="#C1E7DB" strokeWidth="2" />
+          <line x1="56" y1="50" x2="140" y2="50" stroke="#D1EFE6" strokeWidth="4" strokeLinecap="round" />
+          <line x1="56" y1="64" x2="120" y2="64" stroke="#D1EFE6" strokeWidth="4" strokeLinecap="round" />
+          <text x="100" y="92" textAnchor="middle" fontSize="20">💚</text>
         </g>
         </g>
         {/* face */}
         <g className="envelope__eyes">
-          <ellipse cx="78" cy="122" rx="5" ry="6.5" fill="#3E2433" />
-          <ellipse cx="122" cy="122" rx="5" ry="6.5" fill="#3E2433" />
+          <ellipse cx="78" cy="122" rx="5" ry="6.5" fill="#273B36" />
+          <ellipse cx="122" cy="122" rx="5" ry="6.5" fill="#273B36" />
           <circle cx="80" cy="119" r="1.8" fill="#fff" />
           <circle cx="124" cy="119" r="1.8" fill="#fff" />
         </g>
-        <ellipse cx="66" cy="134" rx="7" ry="3.5" fill="#F28CB1" opacity=".6" />
-        <ellipse cx="134" cy="134" rx="7" ry="3.5" fill="#F28CB1" opacity=".6" />
-        <path d="M92 132 Q100 140 108 132" fill="none" stroke="#B9466D" strokeWidth="2.6" strokeLinecap="round" />
+        <ellipse cx="66" cy="134" rx="7" ry="3.5" fill="#9ADDC9" opacity=".6" />
+        <ellipse cx="134" cy="134" rx="7" ry="3.5" fill="#9ADDC9" opacity=".6" />
+        <path d="M92 132 Q100 140 108 132" fill="none" stroke="#457A6A" strokeWidth="2.6" strokeLinecap="round" />
         {/* heart seal */}
         <path
           className="envelope__seal"
           d="M100 112 C93 107 89 103 89 98.5 a5 5 0 0 1 11 -1.5 a5 5 0 0 1 11 1.5 c0 4.5 -4 8.5 -11 13.5z"
-          fill="#E46FA0"
+          fill="#72C6AD"
         />
       </svg>
       <span className="envelope__hearts">
@@ -159,7 +159,7 @@ export default function Contact() {
 
   return (
     <section id="contact" className="section contact">
-      <SectionTitle eyebrow="💌 Contact" title="LET'S CONNECT!" subtitle="Have an opportunity, a project idea, or just want to say hi? My inbox is always open." />
+      <SectionTitle eyebrow="💌 Contact" title="LET'S CONNECT!" subtitle="Got an internship, a project idea or a question? Send me a message. I read every one." />
 
       <div className="contact__grid">
         <Reveal className="contact__side">
@@ -168,11 +168,11 @@ export default function Contact() {
             <AnimatePresence>
               {state === 'sent' && (
                 <motion.div className="contact__sent glass" initial={{ opacity: 0, scale: 0.7 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0 }} transition={{ delay: 0.8 }}>
-                  <span>💖</span>
+                  <span>💚</span>
                   <strong>Thank you!</strong>
                   <p>
                     {delivery === 'direct'
-                      ? 'Your message is on its way — I’ll reply soon!'
+                      ? 'Your message is on its way. I’ll get back to you soon!'
                       : delivery === 'error'
                         ? `Hmm, that didn’t go through. Please email me at ${profile.email}.`
                         : 'Your email app should open with your message ready to send.'}

@@ -28,6 +28,8 @@ const CODE = [
   { t: "'code'", c: 's' },
   { t: ', ', c: 'p' },
   { t: "'design'", c: 's' },
+  { t: ', ', c: 'p' },
+  { t: "'hackathons'", c: 's' },
   { t: '],\n', c: 'p' },
   { t: '  mood', c: 'v' },
   { t: ': ', c: 'p' },
@@ -37,7 +39,7 @@ const CODE = [
   { t: '.', c: 'p' },
   { t: 'build', c: 'f' },
   { t: '(', c: 'p' },
-  { t: "'dreams'", c: 's' },
+  { t: "'something useful'", c: 's' },
   { t: ');', c: 'p' },
 ]
 const FULL = CODE.reduce((n, s) => n + s.t.length, 0)
@@ -129,24 +131,24 @@ function DeskScene() {
           <defs>
             <linearGradient id="lid" x1="0" y1="0" x2="1" y2="1">
               <stop offset="0%" stopColor="#FFFFFF" />
-              <stop offset="100%" stopColor="#F3D3E2" />
+              <stop offset="100%" stopColor="#D9EDE7" />
             </linearGradient>
           </defs>
-          <rect x="22" y="6" width="176" height="118" rx="12" fill="url(#lid)" stroke="#EFA6C8" strokeWidth="3" />
+          <rect x="22" y="6" width="176" height="118" rx="12" fill="url(#lid)" stroke="#B4E1D4" strokeWidth="3" />
           <path
             className="laptop__logo"
             d="M110 82 C96 72 88 64 88 55 a10 10 0 0 1 22 -3 a10 10 0 0 1 22 3 c0 9 -8 17 -22 27z"
-            fill="#F28CB1"
+            fill="#9ADDC9"
           />
-          <text x="110" y="108" textAnchor="middle" fontFamily="JetBrains Mono" fontSize="9" fill="#D07AA2">
+          <text x="110" y="108" textAnchor="middle" fontFamily="JetBrains Mono" fontSize="9" fill="#77B5A2">
             {'<code with love/>'}
           </text>
-          <path d="M4 128 h212 l-10 14 h-192 z" fill="#F7C6DA" stroke="#EFA6C8" strokeWidth="2" />
+          <path d="M4 128 h212 l-10 14 h-192 z" fill="#CFEEE5" stroke="#B4E1D4" strokeWidth="2" />
           {/* stickers */}
-          <circle cx="50" cy="30" r="9" fill="#FADADD" stroke="#EFA6C8" />
+          <circle cx="50" cy="30" r="9" fill="#E0F4EE" stroke="#B4E1D4" />
           <text x="50" y="34" textAnchor="middle" fontSize="10">⭐</text>
-          <rect x="160" y="22" width="22" height="14" rx="4" fill="#FADADD" stroke="#EFA6C8" />
-          <text x="171" y="32" textAnchor="middle" fontFamily="JetBrains Mono" fontSize="7" fill="#C86A97">{'{ }'}</text>
+          <rect x="160" y="22" width="22" height="14" rx="4" fill="#E0F4EE" stroke="#B4E1D4" />
+          <text x="171" y="32" textAnchor="middle" fontFamily="JetBrains Mono" fontSize="7" fill="#61A792">{'{ }'}</text>
         </svg>
 
         {/* mug with steam */}
@@ -168,7 +170,7 @@ function DeskScene() {
         </div>
 
         {/* plant */}
-        <div className="plant" aria-hidden="true">🌷</div>
+        <div className="plant" aria-hidden="true">🪴</div>
       </div>
     </motion.div>
   )
@@ -201,7 +203,8 @@ export default function Hero() {
           viewport={{ once: true, amount: 0.3 }} whileInView={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.1 }}
         >
-          <span className="dot" /> Available for internships
+          {profile.photo ? <img className="hero__avatar" src={profile.photo} alt="" /> : <span className="dot" />} Open to internships
+          and collaborations
         </motion.span>
 
         <h1 className="hero__title">
@@ -216,7 +219,7 @@ export default function Hero() {
           viewport={{ once: true, amount: 0.3 }} whileInView={{ opacity: 1, x: 0 }}
           transition={{ delay: 1.5 }}
         >
-          <span className="hero__wave">👋</span> Welcome to my little <strong>digital world</strong>
+          <span className="hero__wave">👋</span> Thanks for stopping by my <strong>little corner</strong> of the internet
         </motion.p>
 
         <motion.p

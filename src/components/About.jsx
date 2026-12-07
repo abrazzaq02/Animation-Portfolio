@@ -103,33 +103,33 @@ export default function About() {
 
   return (
     <section id="about" className="section about">
-      <SectionTitle eyebrow="👩🏻‍💻 About Me" title="A LITTLE ABOUT ME" subtitle="A little story about the human behind the code." />
+      <SectionTitle eyebrow="👋 About Me" title="A LITTLE ABOUT ME" subtitle="The person behind the projects." />
 
       <div className="about__grid">
         <Reveal className="about__art">
           <div className="about__stage" ref={girlRef} onMouseEnter={() => setHello(true)} onMouseLeave={() => setHello(false)}>
             <div className="about__ring" />
             <div className="about__ring about__ring--2" />
-            <motion.div className="about__girl" animate={{ y: [0, -10, 0] }} transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut' }}>
+            {profile.photo && (
+              <motion.img
+                className="about__portrait"
+                src={profile.photo}
+                alt={`Portrait of ${profile.name}`}
+                initial={{ scale: 0.85, opacity: 0 }}
+                whileInView={{ scale: 1, opacity: 1 }}
+                viewport={{ once: true }}
+                transition={{ type: 'spring', stiffness: 160, damping: 16 }}
+              />
+            )}
+            <motion.div className={`about__girl ${profile.photo ? 'about__girl--mini' : ''}`} animate={{ y: [0, -10, 0] }} transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut' }}>
               <Girl pose="stand" mood={hello ? 'wave' : 'idle'} />
             </motion.div>
             <motion.div
               className="about__bubble glass"
               animate={{ opacity: hello ? 1 : 0, scale: hello ? 1 : 0.6, y: hello ? 0 : 10 }}
             >
-              Hi, I'm {profile.name}! 💖
+              Hi, I'm {profile.name.split(' ')[0]}! 💚
             </motion.div>
-            {profile.photo && (
-              <motion.img
-                className="about__photo"
-                src={profile.photo}
-                alt={profile.name}
-                initial={{ scale: 0, rotate: -12 }}
-                whileInView={{ scale: 1, rotate: -6 }}
-                viewport={{ once: true }}
-                transition={{ type: 'spring', stiffness: 220, damping: 14, delay: 0.3 }}
-              />
-            )}
             <span className="orbit orbit--1">{'</>'}</span>
             <span className="orbit orbit--2">☕</span>
             <span className="orbit orbit--3">💡</span>
