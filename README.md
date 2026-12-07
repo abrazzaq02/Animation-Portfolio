@@ -46,6 +46,10 @@ All text lives in **`src/data/portfolio.js`** — including the best friend's na
 
 The contact form validates input. With no setup it opens the visitor's email app addressed to `profile.email`. To receive messages straight in your inbox, create a free form at Formspree or Web3Forms and paste its URL into `contactForm.endpoint` (plus `accessKey` for Web3Forms).
 
+### Certificates
+
+Certificate pictures live in `public/certificates/` (a full-size `<name>.jpg` plus a smaller `<name>-thumb.jpg` for the grid) and are listed in `certificates` in `portfolio.js`. The **Certificates** section shows them as a gallery; clicking one opens it full size, with arrow keys or the ‹ › buttons to move between them.
+
 ### Project pictures
 
 Each project's `cover` in `portfolio.js` picks one of the built-in illustrations (`ai-chat`, `ai-vision`, `portfolio`, `students`, `calculator`, `todo`). Set `featured: true` on one project to show it in the big spotlight card.

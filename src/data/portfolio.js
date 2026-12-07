@@ -42,6 +42,7 @@ export const navLinks = [
   { id: 'skills', label: 'Skills' },
   { id: 'projects', label: 'Projects' },
   { id: 'education', label: 'Journey' },
+  { id: 'certificates', label: 'Certificates' },
   { id: 'creative', label: 'Creative' },
   { id: 'contact', label: 'Contact' },
 ]
@@ -217,6 +218,29 @@ export const certifications = [
   "Open Hack '26: 24-Hour Hybrid Hackathon · MUET SZAB Khairpur (Oct 2026)",
   'Mastering Ideation & Pitching · EF Hult Prize Workshop (Nov 2026)',
   'SIBAFEST: Sukkur IBA University Tech Fest (Participation)',
+]
+
+// Certificate pictures shown in the "Certificates" gallery. Files live in public/certificates/
+// (each has a smaller "<file>-thumb.jpg" for the grid). verify: optional link to an online check.
+export const certificates = [
+  { file: 'roshan-kal-best-project', title: 'Certificate of Distinction: Best Project', issuer: 'Roshan Kal · Sukkur Beverages Pvt Ltd', date: 'IT Department', tag: 'Award' },
+  { file: 'roshan-kal-internship', title: 'Certificate of Achievement: IT Internship', issuer: 'Sukkur Beverages Pvt Ltd (PepsiCo International franchise)', date: 'Internship', tag: 'Internship' },
+  { file: 'icreativez-internship', title: 'Certificate of Excellence: 3-Month Internship', issuer: 'icreativez Technologies', date: '21 July 2026', tag: 'Internship' },
+  { file: 'srso-experience', title: 'Experience Certificate: 4-Week IT Internship', issuer: 'Sindh Rural Support Organization (SRSO)', date: '1 August 2025', tag: 'Internship' },
+  { file: 'nylp-ai-hackathon-2026', title: 'NYLP x AI Hackathon 2026: Building AI Products', issuer: 'National Youth Leadership Programme (NYLP)', date: '15–18 October 2026', tag: 'Hackathon' },
+  { file: 'open-hack-26', title: "Open Hack '26: 24-Hour Hybrid Hackathon", issuer: 'Dept. of Software Engineering, MUET SZAB Khairpur', date: '13 October 2026', tag: 'Hackathon' },
+  { file: 'hult-prize-ideation-pitching', title: 'Mastering Ideation and Pitching', issuer: 'EF Hult Prize at BMU × MUET SZAB', date: '7 November 2026', tag: 'Workshop' },
+  {
+    file: 'sukkur-iba-gaming-animation',
+    title: 'Gaming & Animation: IT Industry Readiness Bootcamp',
+    issuer: 'Sukkur IBA University · NexSkill · Govt. of Sindh IT Dept.',
+    date: 'Bootcamp',
+    tag: 'Training',
+    verify: 'https://verifybootcamp.netlify.app/certificate/801',
+  },
+  { file: 'sukkur-iba-web-development', title: 'Web Development: 2-Month Course', issuer: 'Sukkur IBA University · EDC', date: 'June 5 – July 26, 2024', tag: 'Course' },
+  { file: 'sukkur-iba-ms-office', title: 'MS Office Specialization: 2-Month Course', issuer: 'Sukkur IBA University · EDC', date: 'June 5 – July 26, 2024', tag: 'Course' },
+  { file: 'sibafest', title: 'SIBAFEST: Certificate of Participation', issuer: 'Sukkur IBA University Tech Fest', date: 'Participation', tag: 'Event' },
 ]
 
 export const achievements = [
