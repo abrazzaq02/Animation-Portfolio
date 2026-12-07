@@ -4,24 +4,25 @@
 // ─────────────────────────────────────────────────────────────
 
 export const profile = {
-  name: 'Your Name', // ← your best friend's name (used in the showreel, hero, footer)
+  name: 'Aaisha Kalwar',
   role: 'Computer Science Student',
-  subtitle: 'Dreamer | Coder | Creative Thinker | Future Developer',
-  email: 'your.email@example.com',
-  location: 'Your City, Country',
-  university: 'University / College Name',
+  subtitle: 'Hackathon Explorer | Web Developer | Creative Thinker | Future AI Builder',
+  email: 'aaishakalwar@gmail.com',
+  location: 'Sukkur, Sindh, Pakistan',
+  university: 'Sukkur IBA University',
   // Optional real photo, e.g. '/photo.jpg' (put the file in /public). Leave '' to show only the illustrated character.
   photo: '',
+  // Leave a link '' to hide that icon everywhere.
   socials: {
-    github: 'https://github.com/',
-    linkedin: 'https://www.linkedin.com/',
-    instagram: 'https://www.instagram.com/',
+    linkedin: 'https://www.linkedin.com/in/aaishakalwar/',
+    github: '',
+    instagram: '',
   },
 }
 
-// The signature shown at the end of the showreel and in the outro: "Made with Love for … ♡"
+// The signature shown at the end of the intro animation and in the outro: "Made with Love for … ♡"
 export const dedication = {
-  for: "[Best Friend's Name]",
+  for: 'Aaisha Kalwar',
   from: 'Your Bestie',
 }
 
@@ -36,7 +37,7 @@ export const contactForm = {
 }
 
 export const navLinks = [
-  { id: 'showreel', label: 'Showreel' },
+  { id: 'showreel', label: 'Intro' },
   { id: 'about', label: 'About' },
   { id: 'skills', label: 'Skills' },
   { id: 'projects', label: 'Projects' },
@@ -47,22 +48,22 @@ export const navLinks = [
 
 export const about = {
   intro:
-    "Hi there! I'm a Computer Science student who loves turning ideas into delightful, useful software. I enjoy the moment a messy problem finally clicks — and I care just as much about how something feels to use as how it works under the hood.",
+    "Hi there! I'm Aaisha, a tech enthusiast from Sukkur who loves turning ideas into useful, delightful software. I've interned in the IT departments of Sukkur Beverages (a PepsiCo International franchise), the Sindh Rural Support Organization (SRSO) and icreativez Technologies, and my project at Sukkur Beverages won Best Project in the IT Department.",
   more:
-    "When I'm not debugging, you'll find me sketching UI ideas, experimenting with AI models, exploring new frameworks, joining hackathons or helping classmates untangle their code. I'm currently looking for internships and collaborations where I can learn, build and grow.",
+    "You'll usually find me at a hackathon, like Open Hack '26 with team Bug Hunters or the NYLP x AI Hackathon 2026: Building AI Products, or learning something new: web development and gaming & animation at Sukkur IBA University, and ideation & pitching at an EF Hult Prize workshop. I'm always open to internships and collaborations where I can learn, build and grow.",
   interests: [
     { label: 'Programming', icon: 'code' },
     { label: 'Web Development', icon: 'web' },
-    { label: 'UI/UX Design', icon: 'design' },
-    { label: 'Technology', icon: 'tech' },
-    { label: 'Problem Solving', icon: 'puzzle' },
-    { label: 'AI & Machine Learning', icon: 'brain' },
+    { label: 'Gaming & Animation', icon: 'design' },
+    { label: 'AI Products', icon: 'brain' },
+    { label: 'Hackathons', icon: 'puzzle' },
+    { label: 'Innovation & Pitching', icon: 'tech' },
   ],
   stats: [
-    { value: 15, suffix: '+', label: 'Projects Built' },
-    { value: 7, suffix: '', label: 'Languages' },
-    { value: 250, suffix: '+', label: 'Problems Solved' },
-    { value: 999, suffix: '+', label: 'Cups of Coffee' },
+    { value: 3, suffix: '', label: 'Internships' },
+    { value: 2, suffix: '', label: 'Hackathons' },
+    { value: 11, suffix: '', label: 'Certificates' },
+    { value: 1, suffix: '', label: 'Best Project Award' },
   ],
 }
 
@@ -159,99 +160,113 @@ export const projects = [
 
 export const education = [
   {
-    year: '2019 – 2021',
-    title: 'High School / Secondary',
-    place: 'Your School Name',
-    text: 'Fell in love with maths and wrote my very first "Hello, World!" in a computer class.',
-    icon: 'school',
-  },
-  {
-    year: '2022',
-    title: 'Started B.S. Computer Science',
-    place: 'University / College Name',
-    text: 'Foundations of programming, discrete mathematics and my first group software project.',
-    icon: 'uni',
-  },
-  {
-    year: '2023',
-    title: 'Core CS Courses',
-    place: 'University / College Name',
-    text: 'Data Structures, Algorithms, OOP, Databases, Operating Systems and Computer Networks.',
+    year: 'Jun – Jul 2024',
+    title: 'Web Development & MS Office',
+    place: 'Sukkur IBA University · EDC',
+    text: 'Completed two 2-month skills development courses at the Executive Development Center: Web Development and MS Office Specialization.',
     icon: 'book',
   },
   {
-    year: '2024 – Present',
-    title: 'Computer Science Student',
-    place: 'University / College Name',
-    text: 'Web development, software engineering, AI fundamentals, and building real projects.',
+    year: '2025',
+    title: 'IT Internship at SRSO',
+    place: 'Sindh Rural Support Organization, Sukkur',
+    text: 'A four-week academic internship in the Information Technology Department, certified as a hardworking, dedicated and proficient intern.',
+    icon: 'uni',
+  },
+  {
+    year: 'Jul 2026',
+    title: '3-Month Online Internship',
+    place: 'icreativez Technologies',
+    text: 'Completed a three-month online internship and received a Certificate of Excellence.',
+    icon: 'cert',
+  },
+  {
+    year: 'Oct 2026',
+    title: 'Two Hackathons',
+    place: "Open Hack '26 · NYLP x AI Hackathon",
+    text: "A 24-hour hybrid hackathon at MUET SZAB Khairpur with team Bug Hunters (13 Oct), then Building AI Products at the NYLP x AI Hackathon 2026 (15–18 Oct).",
+    icon: 'trophy',
+  },
+  {
+    year: 'Nov 2026',
+    title: 'Mastering Ideation & Pitching',
+    place: 'EF Hult Prize',
+    text: 'An online cross-border innovation & entrepreneurship workshop, Bangladesh x Pakistan.',
     icon: 'grad',
   },
 ]
 
 export const courses = [
-  'Data Structures & Algorithms',
-  'Object-Oriented Programming',
-  'Database Systems',
-  'Web Engineering',
-  'Software Engineering',
-  'Human-Computer Interaction',
+  'Web Development',
+  'MS Office Specialization',
+  'Gaming & Animation',
+  'Building AI Products',
+  'Ideation & Pitching',
+  'IT Department Operations',
 ]
 
 export const certifications = [
-  'Responsive Web Design — freeCodeCamp',
-  'Python for Everybody — Coursera',
-  'Google UX Design (in progress)',
-  'Git & GitHub Essentials',
+  'Certificate of Distinction: Best Project, IT Department · Roshan Kal, Sukkur Beverages',
+  'Certificate of Achievement: IT Internship · Sukkur Beverages Pvt Ltd (PepsiCo International franchise)',
+  'Experience Certificate: 4-Week IT Internship · SRSO (Aug 2025)',
+  'Certificate of Excellence: 3-Month Internship · icreativez (Jul 2026)',
+  'Gaming & Animation: IT Industry Readiness Bootcamp · Sukkur IBA University',
+  'Web Development: 2-Month Course · Sukkur IBA University EDC (2024)',
+  'MS Office Specialization: 2-Month Course · Sukkur IBA University EDC (2024)',
+  'NYLP x AI Hackathon 2026: Building AI Products (Oct 2026)',
+  "Open Hack '26: 24-Hour Hybrid Hackathon · MUET SZAB Khairpur (Oct 2026)",
+  'Mastering Ideation & Pitching · EF Hult Prize Workshop (Nov 2026)',
+  'SIBAFEST: Sukkur IBA University Tech Fest (Participation)',
 ]
 
 export const achievements = [
   {
-    title: "Dean's List",
-    text: 'Recognised for academic excellence across consecutive semesters.',
-    tag: 'Academic',
-    icon: 'medal',
-  },
-  {
-    title: 'Hackathon Finalist',
-    text: 'Built a campus helper app in 24 hours with an amazing team.',
-    tag: 'Competition',
+    title: 'Best Project Award',
+    text: 'Certificate of Distinction for the best project presented in the Information Technology Department at Sukkur Beverages (Roshan Kal).',
+    tag: 'Award',
     icon: 'trophy',
   },
   {
-    title: '250+ Coding Problems',
-    text: 'Solved problems on LeetCode & HackerRank, focusing on DSA.',
-    tag: 'Coding Challenge',
+    title: 'Certificate of Excellence',
+    text: 'Successfully completed a three-month online internship at icreativez Technologies.',
+    tag: 'Internship',
+    icon: 'medal',
+  },
+  {
+    title: 'NYLP x AI Hackathon 2026',
+    text: 'Turned ideas into AI-powered solutions at "Building AI Products", 15–18 October 2026.',
+    tag: 'Hackathon',
     icon: 'code',
   },
   {
-    title: 'Web Design Certificate',
-    text: 'Completed responsive web design certification with honours.',
-    tag: 'Certificate',
-    icon: 'cert',
-  },
-  {
-    title: 'Coding Club Lead',
-    text: 'Organised workshops teaching HTML, CSS & Git to 100+ students.',
-    tag: 'Leadership',
+    title: "Open Hack '26",
+    text: 'A 24-hour hybrid hackathon at MUET SZAB Khairpur with team Bug Hunters.',
+    tag: 'Hackathon',
     icon: 'users',
   },
   {
-    title: 'Open Source Contributor',
-    text: 'Merged pull requests into community projects on GitHub.',
-    tag: 'Open Source',
-    icon: 'github',
+    title: 'IT Internships',
+    text: 'Internships in the IT departments of Sukkur Beverages (a PepsiCo International franchise) and the Sindh Rural Support Organization.',
+    tag: 'Experience',
+    icon: 'uni',
+  },
+  {
+    title: 'Gaming & Animation Bootcamp',
+    text: 'Hands-on training under the IT Industry Readiness Bootcamp Program at Sukkur IBA University.',
+    tag: 'Training',
+    icon: 'cert',
   },
 ]
 
-// Content used by the 40-second showreel at the top of the site.
+// Content used by the intro animation at the top of the site.
 export const showreel = {
-  aboutIntro: 'A Computer Science student who turns ideas into delightful, useful software.',
+  aboutIntro: 'A tech enthusiast from Sukkur who turns ideas into useful, delightful software.',
   about: [
-    ['💻', 'Passionate about technology and how things work'],
-    ['⌨️', 'Loves programming — from Python to React'],
-    ['🎨', 'Creative thinker with an eye for design'],
-    ['🧩', 'Enjoys solving tricky problems step by step'],
-    ['🚀', 'Goal: grow into a full-stack & AI developer'],
+    ['💻', 'IT intern at Sukkur Beverages, SRSO & icreativez'],
+    ['🏆', 'Won Best Project in the IT Department'],
+    ['🤖', "Hackathons: NYLP x AI 2026 & Open Hack '26"],
+    ['🎮', 'Trained in Gaming & Animation and Web Development'],
+    ['🚀', 'Learning ideation & pitching with EF Hult Prize'],
   ],
   // ids from `projects` above (3 or 4 look best)
   projects: ['portfolio', 'students', 'calculator', 'todo'],

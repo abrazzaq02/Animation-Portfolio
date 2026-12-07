@@ -1,10 +1,10 @@
 /* ═══════════════════════════════════════════════════════════════
-   40s showreel — the stage is a size container, so every element is
+   Intro animation — the stage is a size container, so every element is
    sized in cqw/cqh and scales perfectly with the 16:9 / 9:16 frame.
    ═══════════════════════════════════════════════════════════════ */
 
 .sr {
-  --fw: min(100%, calc((100svh - var(--nav-h) - 128px) * 16 / 9));
+  --fw: min(100%, calc((100svh - var(--nav-h) - 96px) * 16 / 9));
   position: relative;
   z-index: 1;
   min-height: 100vh;
@@ -35,7 +35,6 @@
   container-type: size;
   container-name: stage;
   isolation: isolate;
-  cursor: pointer;
   user-select: none;
   font-family: var(--font-display);
   color: var(--ink);
@@ -201,20 +200,6 @@
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-}
-.sr-intro__tag {
-  position: absolute;
-  top: 12%;
-  left: 0;
-  right: 0;
-  margin: 0;
-  text-align: center;
-  font-family: var(--font-body);
-  font-weight: 600;
-  font-size: 1.5cqw;
-  letter-spacing: 0.35em;
-  text-transform: uppercase;
-  color: var(--berry);
 }
 
 /* HELLO */
@@ -912,179 +897,30 @@
   animation: beat 0.9s ease-in-out infinite;
 }
 
-/* end card */
-.sr__end {
-  position: absolute;
-  inset: 0;
-  z-index: 30;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 16px;
-  flex-wrap: wrap;
-  padding: 20px;
-  cursor: default;
-  animation: fadeIn 0.6s ease both;
-}
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(10px);
-  }
-}
-
-/* ── controls ── */
-.sr__controls {
-  width: var(--fw);
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  padding: 10px 16px 10px 10px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.65);
-  border: 1.5px solid #fff;
-  box-shadow: var(--shadow);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-}
-.sr__play {
-  flex: none;
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  border: 0;
+/* scroll cue under the animation */
+.sr__more {
   display: grid;
   place-items: center;
-  font-size: 1.15rem;
-  color: #fff;
-  background: var(--grad);
-  box-shadow: 0 8px 18px -8px var(--rose-deep);
-  transition: transform 0.2s;
-}
-.sr__play:hover {
-  transform: scale(1.08);
-}
-.sr__track {
-  position: relative;
-  flex: 1;
-  height: 44px;
-}
-.sr__rail {
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 10px;
-  height: 6px;
-  border-radius: 6px;
-  background: rgba(248, 200, 220, 0.7);
-  overflow: hidden;
-}
-.sr__fill {
-  position: absolute;
-  inset: 0;
-  background: var(--grad);
-  transform-origin: left;
-  transform: scaleX(0);
-}
-.sr__tick {
-  position: absolute;
-  top: 0;
-  width: 2px;
-  height: 100%;
-  background: #fff;
-}
-.sr__scrub {
-  position: absolute;
-  left: -8px;
-  right: -8px;
-  top: 0;
-  width: calc(100% + 16px);
-  height: 26px;
-  margin: 0;
-  background: transparent;
-  -webkit-appearance: none;
-  appearance: none;
-  cursor: pointer;
-}
-.sr__scrub::-webkit-slider-runnable-track {
-  height: 26px;
-  background: transparent;
-}
-.sr__scrub::-moz-range-track {
-  background: transparent;
-}
-.sr__scrub::-webkit-slider-thumb {
-  -webkit-appearance: none;
-  width: 16px;
-  height: 16px;
-  margin-top: 5px;
+  width: 42px;
+  height: 42px;
   border-radius: 50%;
-  background: #fff;
-  border: 3px solid var(--rose-deep);
-  box-shadow: 0 2px 8px rgba(217, 108, 157, 0.5);
-}
-.sr__scrub::-moz-range-thumb {
-  width: 12px;
-  height: 12px;
-  border-radius: 50%;
-  background: #fff;
-  border: 3px solid var(--rose-deep);
-}
-.sr__chapters {
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 22px;
-  height: 20px;
-}
-.sr__chapters button {
-  position: absolute;
-  translate: -50% 0;
-  border: 0;
-  background: none;
-  padding: 2px 4px;
-  font-size: 0.68rem;
-  font-weight: 600;
-  color: var(--ink-soft);
-  white-space: nowrap;
-  border-radius: 6px;
-  transition: color 0.2s;
-}
-.sr__chapters button:first-child {
-  translate: 0 0;
-}
-.sr__chapters button:hover,
-.sr__chapters button.is-on {
+  font-size: 1.3rem;
   color: var(--berry);
+  background: rgba(255, 255, 255, 0.7);
+  border: 1.5px solid #fff;
+  box-shadow: var(--shadow);
+  animation: srBob 1.8s ease-in-out infinite;
 }
-.sr__chapters button.is-on::before {
-  content: '♥ ';
-}
-.sr__time {
-  flex: none;
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
-  font-weight: 600;
-  color: var(--berry);
-}
-.sr__skip {
-  flex: none;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  border: 1.5px solid var(--rose);
-  background: #fff;
-  color: var(--berry);
-  font-weight: 600;
-  font-size: 0.82rem;
-  padding: 7px 14px;
-  border-radius: 999px;
+@keyframes srBob {
+  50% {
+    transform: translateY(6px);
+  }
 }
 
 /* ═══════════ 9:16 portrait composition (phones) ═══════════ */
 @media (max-width: 720px) {
   .sr {
-    --fw: min(100%, calc((100svh - var(--nav-h) - 118px) * 9 / 16));
+    --fw: min(100%, calc((100svh - var(--nav-h) - 86px) * 9 / 16));
     padding-top: calc(var(--nav-h) + 4px);
     gap: 10px;
   }
@@ -1114,11 +950,6 @@
   }
   .sr-intro__reflect {
     top: calc(33% + 13.5cqw);
-  }
-  .sr-intro__tag {
-    top: 25%;
-    font-size: 3cqw;
-    letter-spacing: 0.25em;
   }
   /* hello */
   .sr-hello__float span {
@@ -1445,32 +1276,6 @@
   }
   .sr-outro__sig {
     font-size: 7.4cqw;
-  }
-  /* controls */
-  .sr__controls {
-    gap: 8px;
-    padding: 8px 12px 8px 8px;
-  }
-  .sr__play {
-    width: 40px;
-    height: 40px;
-  }
-  .sr__chapters button {
-    display: none;
-  }
-  .sr__chapters button.is-on {
-    display: block;
-    left: 50% !important;
-    translate: -50% 0;
-  }
-  .sr__skip {
-    padding: 6px 10px;
-    font-size: 0.75rem;
-  }
-}
-@media (max-width: 380px) {
-  .sr__time {
-    display: none;
   }
 }
 

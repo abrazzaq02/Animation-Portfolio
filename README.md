@@ -2,9 +2,9 @@
 
 A dreamy, fully animated, interactive portfolio for a Computer Science student — a personalised gift for a best friend — built with **React + Vite + GSAP (ScrollTrigger) + Framer Motion**.
 
-## 🎬 40-second showreel
+## 🎬 Intro animation
 
-The site opens with a cinematic showreel driven by **one GSAP master timeline** (`src/components/Showreel.jsx`):
+The site opens with a looping animated story driven by **one GSAP master timeline** (`src/components/Showreel.jsx`):
 
 | Time | Label | Scene |
 |---|---|---|
@@ -18,7 +18,7 @@ The site opens with a cinematic showreel driven by **one GSAP master timeline** 
 | 32–36s | `contact` | "LET'S CONNECT!" envelope opens and releases hearts |
 | 36–40s | `outro` | "THANK YOU FOR VISITING!" + signature, fade to sparkles |
 
-Play/pause, a scrubbable progress bar with chapter markers, replay and skip. 16:9 on desktop, a recomposed 9:16 layout on phones. Autoplays only when on screen; respects `prefers-reduced-motion`.
+It plays like an animation, not a video: no player controls, it loops on its own, rests while scrolled off screen, and a scroll cue leads into the portfolio. 16:9 on desktop, a recomposed 9:16 layout on phones; respects `prefers-reduced-motion`.
 Timings live in `CHAPTERS`, the character's positions in `GIRL_POS` and her actions in `GIRL_ACTING`.
 
 ## ✨ Highlights
@@ -42,7 +42,7 @@ npm run build    # production build in dist/
 
 ## 🎀 Make it yours
 
-All text lives in **`src/data/portfolio.js`** — including the best friend's name for the signature (`dedication.for`), an optional real photo (`profile.photo`), the showreel content (`showreel`) — your name, email, university, social links, skills, projects, education and achievements. Change it there and every section updates.
+All text lives in **`src/data/portfolio.js`** — including the best friend's name for the signature (`dedication.for`), an optional real photo (`profile.photo`), the intro animation content (`showreel`) — your name, email, university, social links (leave one `''` to hide its icon), skills, projects, education and achievements. Change it there and every section updates.
 
 The contact form validates input. With no setup it opens the visitor's email app addressed to `profile.email`. To receive messages straight in your inbox, create a free form at Formspree or Web3Forms and paste its URL into `contactForm.endpoint` (plus `accessKey` for Web3Forms).
 
