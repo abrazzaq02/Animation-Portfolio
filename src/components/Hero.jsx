@@ -7,12 +7,12 @@ import { AnimatedText, Button } from './ui.jsx'
 import Icon from './Icons.jsx'
 
 const STACK = [
-  ['react', 'React'],
+  ['html', 'HTML'],
+  ['css', 'CSS'],
   ['js', 'JavaScript'],
   ['python', 'Python'],
-  ['tf', 'TensorFlow'],
   ['java', 'Java'],
-  ['figma', 'Figma'],
+  ['c', 'C'],
 ]
 
 const CODE = [
@@ -264,6 +264,9 @@ export default function Hero() {
           <Button href="#contact" variant="ghost" onClick={scrollTo('contact')} mood="wave">
             Contact Me <span aria-hidden>💌</span>
           </Button>
+          <Button href={profile.cv} variant="ghost" target="_blank" rel="noreferrer" mood="wave">
+            <Icon name="pdf" /> View CV
+          </Button>
         </motion.div>
 
         <motion.div
@@ -278,6 +281,11 @@ export default function Hero() {
           <a className="hero__link glass" href={profile.socials.linkedin} target="_blank" rel="noreferrer">
             <Icon name="linkedin" /> linkedin.com/in/aaishakalwar
           </a>
+          {profile.socials.instagram && (
+            <a className="hero__link glass" href={profile.socials.instagram} target="_blank" rel="noreferrer">
+              <Icon name="instagram" /> @aaisha.rehman_
+            </a>
+          )}
         </motion.div>
 
         <motion.div
